@@ -1,0 +1,1001 @@
+ID,Gender,Marital Status,Work Status,Education,Annual Income (x1000 $),Age,Location,Purchasing Decision-maker,Purchasing Location,Monthly Electronics Spend,Monthly Household Spend,Purchasing Frequency (every x months),Technology Adoption,TV Viewing (hours/day),Favorite feature
+1.0,male,married,professional,none,49.0,30.0,Florida,family,mass-consumer electronics,35.0,150.0,13.0,late,2.0,saving favorite shows to watch as a family
+2.0,male,single,none,none,46.0,36.0,Alabama,single,mass-consumer electronics,35.0,163.0,26.0,late,10.0,saving favorite shows to watch as a family
+3.0,male,married,professional,BA,58.0,66.0,Massachusetts,family,specialty stores,64.0,103.0,13.0,early,0.0,time shifting
+4.0,male,married,none,PhD,51.0,78.0,New York,family,mass-consumer electronics,33.0,154.0,22.0,late,5.0,saving favorite shows to watch as a family
+5.0,female,single,none,none,46.0,52.0,Montana,single,mass-consumer electronics,45.0,161.0,47.0,late,2.0,saving favorite shows to watch as a family
+6.0,female,married,none,BA,31.0,72.0,New Jersey,single,retail,14.0,21.0,32.0,early,1.0,time shifting
+7.0,male,married,professional,none,33.0,62.0,California,single,discount,18.0,40.0,41.0,early,0.0,cool gadget
+8.0,male,married,none,none,29.0,30.0,New Hampshire,single,retail,23.0,75.0,9.0,early,1.0,schedule control
+9.0,male,married,professional,none,57.0,60.0,Massachusetts,family,specialty stores,74.0,358.0,1.0,early,0.0,schedule control
+10.0,female,married,professional,none,30.0,59.0,Idaho,family,discount,16.0,78.0,25.0,early,0.0,schedule control
+11.0,female,single,professional,PhD,29.0,25.0,Florida,single,discount,38.0,66.0,2.0,early,6.0,programming/interactive features
+12.0,female,married,none,none,49.0,57.0,Florida,family,mass-consumer electronics,46.0,225.0,20.0,late,5.0,saving favorite shows to watch as a family
+13.0,male,married,professional,BA,64.0,80.0,New Jersey,family,specialty stores,53.0,257.0,10.0,early,1.0,cool gadget
+14.0,female,married,none,none,27.0,36.0,Nevada,single,discount,16.0,48.0,8.0,early,2.0,schedule control
+15.0,male,single,professional,none,27.0,61.0,California,family,retail,14.0,60.0,39.0,early,1.0,cool gadget
+16.0,female,married,professional,none,33.0,54.0,Illinois,family,retail,14.0,24.0,16.0,early,0.0,cool gadget
+17.0,male,married,professional,BA,31.0,58.0,Idaho,single,discount,16.0,44.0,14.0,early,1.0,cool gadget
+18.0,female,married,professional,none,28.0,30.0,Maine,family,discount,14.0,66.0,8.0,early,2.0,cool gadget
+19.0,female,single,professional,PhD,29.0,25.0,Alaska,single,retail,24.0,101.0,11.0,early,5.0,programming/interactive features
+20.0,female,married,professional,none,28.0,58.0,South Dakota,family,retail,17.0,83.0,16.0,early,0.0,time shifting
+21.0,female,married,none,MA,50.0,75.0,Colorado,family,mass-consumer electronics,47.0,172.0,17.0,late,8.0,saving favorite shows to watch as a family
+22.0,male,single,professional,none,31.0,47.0,New Hampshire,single,discount,16.0,20.0,15.0,early,1.0,cool gadget
+23.0,female,married,none,none,49.0,52.0,Hawaii,family,mass-consumer electronics,38.0,168.0,37.0,late,5.0,saving favorite shows to watch as a family
+24.0,male,married,none,none,48.0,35.0,Washington,family,mass-consumer electronics,51.0,242.0,43.0,late,8.0,saving favorite shows to watch as a family
+25.0,male,single,professional,BA,26.0,25.0,Idaho,single,retail,31.0,117.0,16.0,early,6.0,programming/interactive features
+26.0,male,single,none,none,28.0,74.0,Alaska,family,discount,18.0,73.0,29.0,early,2.0,schedule control
+27.0,male,single,none,none,35.0,75.0,Montana,family,retail,14.0,56.0,32.0,early,2.0,cool gadget
+28.0,male,married,professional,none,28.0,33.0,Idaho,family,discount,17.0,45.0,44.0,early,1.0,schedule control
+29.0,female,married,professional,none,46.0,31.0,California,family,mass-consumer electronics,42.0,154.0,43.0,late,2.0,saving favorite shows to watch as a family
+30.0,female,married,none,none,25.0,35.0,Delaware,family,retail,15.0,27.0,8.0,early,1.0,time shifting
+31.0,female,single,professional,BA,56.0,46.0,Wyoming,single,specialty stores,67.0,259.0,1.0,early,1.0,cool gadget
+32.0,female,married,none,none,32.0,67.0,Rhode Island,single,retail,19.0,24.0,17.0,early,0.0,cool gadget
+33.0,male,single,professional,BA,33.0,69.0,Pennsylvania,family,retail,18.0,40.0,5.0,early,1.0,cool gadget
+34.0,female,married,professional,none,30.0,44.0,Tennessee,family,retail,12.0,16.0,47.0,early,1.0,cool gadget
+35.0,male,married,professional,none,42.0,60.0,Hawaii,family,mass-consumer electronics,43.0,64.0,22.0,late,4.0,saving favorite shows to watch as a family
+36.0,female,single,professional,PhD,46.0,64.0,Missouri,single,mass-consumer electronics,41.0,177.0,34.0,late,11.0,saving favorite shows to watch as a family
+37.0,male,married,none,none,24.0,61.0,Delaware,single,retail,13.0,50.0,38.0,early,1.0,cool gadget
+38.0,female,married,professional,none,28.0,24.0,Florida,single,retail,17.0,40.0,31.0,early,0.0,time shifting
+39.0,male,single,professional,PhD,29.0,20.0,Hawaii,single,web (ebay),30.0,145.0,45.0,early,5.0,programming/interactive features
+40.0,male,married,none,none,35.0,66.0,Hawaii,family,retail,20.0,25.0,34.0,early,1.0,schedule control
+41.0,female,single,professional,MA,30.0,20.0,New York,single,web (ebay),32.0,90.0,43.0,early,2.0,programming/interactive features
+42.0,female,married,professional,BA,54.0,43.0,Vermont,family,specialty stores,44.0,114.0,12.0,early,0.0,schedule control
+43.0,female,married,none,none,24.0,46.0,Idaho,single,retail,19.0,78.0,34.0,early,1.0,time shifting
+44.0,female,single,none,none,32.0,69.0,New Jersey,single,discount,13.0,55.0,26.0,early,0.0,schedule control
+45.0,female,married,professional,none,26.0,38.0,New York,single,retail,12.0,22.0,21.0,early,0.0,schedule control
+46.0,male,single,none,none,33.0,40.0,Maine,family,discount,20.0,61.0,25.0,early,1.0,time shifting
+47.0,female,married,professional,BA,59.0,63.0,Vermont,family,specialty stores,26.0,74.0,15.0,early,2.0,cool gadget
+48.0,male,married,professional,BA,48.0,22.0,New York,family,specialty stores,51.0,185.0,1.0,early,1.0,cool gadget
+49.0,female,single,professional,BA,28.0,29.0,Oregon,single,web (ebay),35.0,136.0,9.0,early,2.0,programming/interactive features
+50.0,male,married,none,none,28.0,61.0,Massachusetts,single,retail,19.0,77.0,4.0,early,0.0,cool gadget
+51.0,male,married,none,none,26.0,36.0,Vermont,family,retail,14.0,31.0,11.0,early,1.0,schedule control
+52.0,male,married,none,none,28.0,58.0,Connecticut,family,discount,19.0,72.0,15.0,early,1.0,schedule control
+53.0,male,married,none,none,31.0,70.0,New Jersey,single,retail,16.0,59.0,36.0,early,1.0,cool gadget
+54.0,male,single,professional,none,33.0,20.0,North Carolina,single,discount,32.0,56.0,5.0,early,4.0,programming/interactive features
+55.0,female,married,none,BA,31.0,45.0,California,single,discount,19.0,30.0,39.0,early,2.0,schedule control
+56.0,female,single,none,MA,36.0,56.0,Rhode Island,single,retail,15.0,46.0,22.0,early,1.0,schedule control
+57.0,male,single,none,none,29.0,29.0,Illinois,single,discount,19.0,93.0,2.0,early,1.0,cool gadget
+58.0,female,married,none,BA,27.0,33.0,Nevada,family,retail,20.0,49.0,40.0,early,1.0,time shifting
+59.0,male,married,professional,BA,49.0,43.0,Hawaii,family,mass-consumer electronics,45.0,153.0,46.0,late,4.0,saving favorite shows to watch as a family
+60.0,male,married,professional,MA,45.0,22.0,Maryland,family,specialty stores,60.0,119.0,9.0,early,2.0,time shifting
+61.0,female,single,professional,none,29.0,51.0,Idaho,family,discount,13.0,53.0,16.0,early,2.0,cool gadget
+62.0,male,married,none,PhD,46.0,52.0,Illinois,family,mass-consumer electronics,44.0,93.0,33.0,late,2.0,saving favorite shows to watch as a family
+63.0,male,married,professional,PhD,53.0,50.0,Rhode Island,family,mass-consumer electronics,35.0,108.0,15.0,late,4.0,saving favorite shows to watch as a family
+64.0,female,married,none,none,26.0,25.0,Illinois,family,retail,13.0,50.0,44.0,early,2.0,cool gadget
+65.0,male,single,professional,BA,27.0,25.0,Nebraska,single,web (ebay),27.0,124.0,16.0,early,1.0,programming/interactive features
+66.0,male,single,professional,MA,34.0,23.0,Georgia,single,web (ebay),34.0,165.0,3.0,early,0.0,programming/interactive features
+67.0,female,single,professional,none,28.0,28.0,Arkansas,single,web (ebay),36.0,117.0,40.0,early,2.0,programming/interactive features
+68.0,male,married,professional,PhD,32.0,74.0,Pennsylvania,single,discount,12.0,20.0,35.0,early,1.0,time shifting
+69.0,female,married,professional,none,28.0,48.0,Maryland,family,discount,10.0,17.0,20.0,early,1.0,schedule control
+70.0,male,married,professional,none,28.0,61.0,North Carolina,family,retail,21.0,45.0,37.0,early,1.0,schedule control
+71.0,male,married,none,BA,29.0,63.0,Hawaii,single,discount,18.0,79.0,21.0,early,2.0,schedule control
+72.0,female,married,none,none,31.0,30.0,Connecticut,family,retail,19.0,40.0,15.0,early,2.0,cool gadget
+73.0,female,married,professional,none,53.0,65.0,Tennessee,family,specialty stores,78.0,334.0,14.0,early,2.0,time shifting
+74.0,male,married,professional,none,30.0,64.0,New York,family,discount,22.0,46.0,8.0,early,0.0,time shifting
+75.0,female,married,none,none,55.0,73.0,Delaware,family,mass-consumer electronics,44.0,208.0,40.0,late,7.0,saving favorite shows to watch as a family
+76.0,female,married,professional,MA,45.0,40.0,Florida,family,mass-consumer electronics,46.0,114.0,29.0,late,6.0,saving favorite shows to watch as a family
+77.0,male,single,professional,BA,55.0,68.0,Colorado,single,specialty stores,50.0,94.0,4.0,early,2.0,time shifting
+78.0,male,single,none,none,25.0,41.0,Maine,family,retail,18.0,38.0,14.0,early,0.0,cool gadget
+79.0,male,married,professional,BA,64.0,80.0,New Jersey,family,specialty stores,60.0,211.0,7.0,early,1.0,cool gadget
+80.0,female,single,professional,BA,32.0,19.0,Nevada,single,retail,34.0,101.0,1.0,early,3.0,programming/interactive features
+81.0,male,single,professional,none,31.0,64.0,Vermont,family,retail,13.0,33.0,44.0,early,1.0,cool gadget
+82.0,male,married,none,none,28.0,80.0,Maine,single,discount,21.0,92.0,28.0,early,1.0,time shifting
+83.0,male,married,professional,none,33.0,40.0,Illinois,single,retail,17.0,58.0,41.0,early,2.0,schedule control
+84.0,female,married,professional,BA,49.0,33.0,Colorado,family,specialty stores,60.0,195.0,7.0,early,1.0,cool gadget
+85.0,female,married,none,none,30.0,31.0,Idaho,single,retail,16.0,75.0,11.0,early,1.0,time shifting
+86.0,female,married,professional,MA,31.0,35.0,Arizona,single,discount,16.0,36.0,7.0,early,2.0,cool gadget
+87.0,male,married,professional,MA,51.0,29.0,Georgia,family,mass-consumer electronics,47.0,191.0,36.0,late,13.0,saving favorite shows to watch as a family
+88.0,male,married,none,none,28.0,32.0,Illinois,single,retail,16.0,65.0,18.0,early,1.0,schedule control
+89.0,female,single,professional,none,30.0,41.0,Massachusetts,single,discount,21.0,55.0,22.0,early,1.0,cool gadget
+90.0,female,single,none,none,27.0,66.0,Pennsylvania,family,retail,18.0,60.0,30.0,early,1.0,schedule control
+91.0,female,married,none,BA,49.0,55.0,New Hampshire,family,mass-consumer electronics,37.0,52.0,43.0,late,13.0,saving favorite shows to watch as a family
+92.0,male,single,none,none,26.0,50.0,Massachusetts,single,discount,19.0,25.0,8.0,early,1.0,time shifting
+93.0,male,single,professional,none,32.0,56.0,Washington,family,retail,17.0,54.0,21.0,early,1.0,cool gadget
+94.0,female,single,professional,PhD,35.0,26.0,Colorado,single,retail,34.0,141.0,38.0,early,3.0,programming/interactive features
+95.0,male,married,professional,PhD,54.0,43.0,Washington,family,specialty stores,75.0,356.0,7.0,early,1.0,time shifting
+96.0,male,married,none,BA,47.0,54.0,Pennsylvania,family,mass-consumer electronics,45.0,73.0,33.0,late,6.0,saving favorite shows to watch as a family
+97.0,female,single,none,MA,49.0,57.0,Wyoming,single,mass-consumer electronics,47.0,156.0,28.0,late,12.0,saving favorite shows to watch as a family
+98.0,male,single,professional,none,29.0,26.0,Iowa,single,discount,30.0,88.0,47.0,early,1.0,programming/interactive features
+99.0,male,married,professional,none,30.0,58.0,Arizona,family,retail,20.0,23.0,8.0,early,1.0,schedule control
+100.0,male,married,none,BA,55.0,57.0,Hawaii,family,mass-consumer electronics,39.0,95.0,18.0,late,0.0,saving favorite shows to watch as a family
+101.0,male,single,professional,BA,56.0,62.0,California,single,specialty stores,53.0,92.0,3.0,early,1.0,time shifting
+102.0,female,single,professional,MA,46.0,79.0,Missouri,single,mass-consumer electronics,41.0,173.0,43.0,late,13.0,saving favorite shows to watch as a family
+103.0,male,married,professional,none,55.0,47.0,Maine,family,specialty stores,65.0,151.0,6.0,early,2.0,schedule control
+104.0,female,married,professional,none,27.0,58.0,Illinois,family,discount,22.0,70.0,30.0,early,1.0,schedule control
+105.0,male,married,none,none,30.0,57.0,Nevada,family,discount,20.0,35.0,48.0,early,1.0,schedule control
+106.0,male,single,none,none,28.0,52.0,Maryland,single,discount,18.0,63.0,30.0,early,0.0,cool gadget
+107.0,female,married,professional,BA,30.0,28.0,New Jersey,single,retail,12.0,26.0,34.0,early,1.0,cool gadget
+108.0,male,married,none,none,32.0,55.0,Tennessee,family,discount,13.0,48.0,18.0,early,0.0,time shifting
+109.0,male,married,professional,BA,54.0,45.0,Maine,family,specialty stores,57.0,216.0,7.0,early,2.0,schedule control
+110.0,female,single,none,none,27.0,63.0,Idaho,single,discount,18.0,73.0,4.0,early,2.0,schedule control
+111.0,male,married,none,none,31.0,25.0,Montana,single,retail,17.0,49.0,17.0,early,1.0,schedule control
+112.0,male,single,professional,BA,54.0,23.0,Georgia,single,specialty stores,67.0,96.0,8.0,early,2.0,time shifting
+113.0,female,married,none,none,27.0,63.0,Florida,family,retail,20.0,40.0,16.0,early,0.0,schedule control
+114.0,male,married,professional,BA,33.0,32.0,Idaho,single,discount,15.0,70.0,45.0,early,1.0,cool gadget
+115.0,male,married,none,none,32.0,73.0,Vermont,single,retail,18.0,31.0,37.0,early,0.0,schedule control
+116.0,female,married,none,none,54.0,73.0,Tennessee,family,mass-consumer electronics,51.0,221.0,37.0,late,11.0,saving favorite shows to watch as a family
+117.0,male,married,none,MA,47.0,48.0,Maine,family,mass-consumer electronics,34.0,109.0,27.0,late,8.0,saving favorite shows to watch as a family
+118.0,female,married,professional,PhD,55.0,67.0,Hawaii,family,specialty stores,41.0,205.0,9.0,early,1.0,schedule control
+119.0,male,married,none,none,29.0,44.0,Washington,single,discount,18.0,26.0,6.0,early,2.0,time shifting
+120.0,female,married,none,none,28.0,42.0,Florida,family,retail,16.0,46.0,16.0,early,1.0,schedule control
+121.0,female,married,professional,MA,31.0,24.0,Maine,single,retail,24.0,37.0,38.0,early,1.0,schedule control
+122.0,male,married,none,none,32.0,48.0,Connecticut,family,retail,18.0,88.0,28.0,early,0.0,time shifting
+123.0,female,single,professional,PhD,33.0,29.0,Pennsylvania,single,retail,30.0,34.0,41.0,early,5.0,programming/interactive features
+124.0,female,married,none,none,49.0,47.0,California,family,mass-consumer electronics,35.0,145.0,35.0,late,13.0,saving favorite shows to watch as a family
+125.0,female,married,professional,none,32.0,70.0,Georgia,single,discount,17.0,73.0,45.0,early,1.0,cool gadget
+126.0,male,married,professional,BA,55.0,46.0,Hawaii,family,specialty stores,50.0,225.0,13.0,early,2.0,schedule control
+127.0,male,married,none,MA,46.0,49.0,Colorado,family,mass-consumer electronics,43.0,62.0,36.0,late,5.0,saving favorite shows to watch as a family
+128.0,male,married,none,none,34.0,67.0,Delaware,family,discount,16.0,43.0,29.0,early,1.0,time shifting
+129.0,female,single,none,none,26.0,72.0,Washington,family,discount,16.0,34.0,21.0,early,2.0,cool gadget
+130.0,male,married,professional,none,30.0,78.0,Kansas,family,retail,20.0,85.0,32.0,early,1.0,time shifting
+131.0,female,single,none,none,32.0,62.0,Colorado,family,discount,12.0,34.0,9.0,early,2.0,schedule control
+132.0,female,single,professional,none,33.0,25.0,Idaho,single,web (ebay),31.0,145.0,1.0,early,0.0,programming/interactive features
+133.0,male,married,none,none,29.0,58.0,Washington,single,retail,16.0,29.0,14.0,early,1.0,cool gadget
+134.0,male,married,professional,BA,53.0,39.0,California,family,specialty stores,67.0,143.0,3.0,early,1.0,schedule control
+135.0,male,married,none,none,26.0,80.0,California,family,discount,19.0,32.0,4.0,early,1.0,schedule control
+136.0,female,married,none,MA,45.0,66.0,Maryland,family,mass-consumer electronics,34.0,56.0,34.0,late,1.0,saving favorite shows to watch as a family
+137.0,female,married,none,none,24.0,41.0,Idaho,single,discount,14.0,63.0,38.0,early,0.0,cool gadget
+138.0,male,married,professional,MA,48.0,51.0,Connecticut,family,mass-consumer electronics,43.0,145.0,37.0,late,3.0,saving favorite shows to watch as a family
+139.0,male,married,professional,none,49.0,22.0,Washington,family,specialty stores,51.0,166.0,13.0,early,2.0,time shifting
+140.0,male,married,professional,BA,51.0,72.0,California,family,mass-consumer electronics,44.0,74.0,40.0,late,6.0,saving favorite shows to watch as a family
+141.0,male,married,none,MA,54.0,60.0,Illinois,family,mass-consumer electronics,41.0,182.0,31.0,late,10.0,saving favorite shows to watch as a family
+142.0,female,married,professional,none,30.0,33.0,Connecticut,family,discount,16.0,57.0,29.0,early,2.0,schedule control
+143.0,female,married,professional,none,31.0,64.0,Ohio,family,discount,16.0,40.0,46.0,early,1.0,cool gadget
+144.0,male,single,professional,BA,46.0,30.0,Louisiana,single,mass-consumer electronics,36.0,112.0,28.0,late,10.0,saving favorite shows to watch as a family
+145.0,male,married,professional,none,34.0,65.0,Vermont,single,discount,22.0,59.0,10.0,early,2.0,cool gadget
+146.0,male,single,professional,PhD,32.0,28.0,Maryland,single,retail,38.0,54.0,9.0,early,5.0,programming/interactive features
+147.0,female,married,professional,BA,52.0,37.0,Pennsylvania,family,specialty stores,65.0,133.0,6.0,early,1.0,time shifting
+148.0,male,married,professional,BA,54.0,43.0,Vermont,family,specialty stores,52.0,83.0,2.0,early,2.0,schedule control
+149.0,female,single,none,none,27.0,77.0,Hawaii,single,discount,17.0,31.0,10.0,early,2.0,cool gadget
+150.0,female,married,professional,none,31.0,47.0,Illinois,family,discount,13.0,27.0,21.0,early,2.0,time shifting
+151.0,male,single,none,none,34.0,67.0,Rhode Island,single,discount,18.0,50.0,42.0,early,1.0,cool gadget
+152.0,male,married,professional,BA,56.0,55.0,New York,family,specialty stores,55.0,72.0,2.0,early,1.0,schedule control
+153.0,female,married,professional,none,44.0,75.0,New Jersey,family,mass-consumer electronics,45.0,208.0,36.0,late,1.0,saving favorite shows to watch as a family
+154.0,female,married,none,PhD,46.0,59.0,Maine,family,mass-consumer electronics,42.0,201.0,42.0,late,5.0,saving favorite shows to watch as a family
+155.0,male,married,professional,BA,55.0,49.0,Massachusetts,family,specialty stores,47.0,142.0,8.0,early,1.0,schedule control
+156.0,female,single,professional,PhD,29.0,19.0,New Hampshire,single,retail,34.0,103.0,11.0,early,5.0,programming/interactive features
+157.0,female,single,professional,none,29.0,18.0,Tennessee,single,discount,36.0,88.0,22.0,early,6.0,programming/interactive features
+158.0,female,married,professional,PhD,51.0,78.0,Arizona,family,mass-consumer electronics,35.0,162.0,13.0,late,12.0,saving favorite shows to watch as a family
+159.0,male,married,professional,BA,48.0,22.0,Massachusetts,family,specialty stores,54.0,138.0,6.0,early,2.0,cool gadget
+160.0,female,married,professional,none,29.0,72.0,North Dakota,family,discount,20.0,31.0,38.0,early,1.0,cool gadget
+161.0,female,single,professional,none,55.0,77.0,North Carolina,single,specialty stores,72.0,299.0,5.0,early,0.0,schedule control
+162.0,female,married,none,none,29.0,78.0,Idaho,family,retail,14.0,37.0,18.0,early,2.0,time shifting
+163.0,female,married,none,none,32.0,23.0,Pennsylvania,single,discount,17.0,35.0,29.0,early,2.0,time shifting
+164.0,male,married,none,none,31.0,66.0,California,single,retail,14.0,38.0,22.0,early,0.0,schedule control
+165.0,male,single,none,none,27.0,62.0,Arizona,family,discount,16.0,24.0,41.0,early,0.0,time shifting
+166.0,female,married,professional,none,57.0,45.0,Delaware,family,specialty stores,79.0,128.0,11.0,early,0.0,cool gadget
+167.0,female,married,none,none,55.0,31.0,Pennsylvania,family,mass-consumer electronics,43.0,206.0,36.0,late,5.0,saving favorite shows to watch as a family
+168.0,male,married,none,BA,49.0,54.0,Colorado,family,mass-consumer electronics,48.0,232.0,28.0,late,11.0,saving favorite shows to watch as a family
+169.0,male,married,none,none,29.0,71.0,Pennsylvania,single,discount,15.0,51.0,30.0,early,0.0,cool gadget
+170.0,male,married,none,MA,43.0,69.0,Maryland,family,mass-consumer electronics,47.0,63.0,37.0,late,5.0,saving favorite shows to watch as a family
+171.0,male,married,professional,MA,47.0,48.0,Idaho,family,mass-consumer electronics,39.0,79.0,20.0,late,10.0,saving favorite shows to watch as a family
+172.0,male,married,professional,none,54.0,45.0,Delaware,family,specialty stores,58.0,144.0,5.0,early,1.0,cool gadget
+173.0,male,married,professional,BA,55.0,50.0,Tennessee,family,specialty stores,55.0,237.0,11.0,early,2.0,schedule control
+174.0,male,married,professional,BA,29.0,21.0,Kentucky,single,web (ebay),38.0,45.0,24.0,early,2.0,programming/interactive features
+175.0,female,married,professional,BA,29.0,37.0,Nevada,family,retail,12.0,16.0,39.0,early,1.0,cool gadget
+176.0,male,married,none,none,31.0,61.0,Maine,family,discount,13.0,23.0,3.0,early,1.0,time shifting
+177.0,female,married,none,none,51.0,37.0,Connecticut,family,mass-consumer electronics,40.0,146.0,33.0,late,13.0,saving favorite shows to watch as a family
+178.0,male,married,none,none,28.0,50.0,Massachusetts,single,retail,19.0,76.0,11.0,early,0.0,cool gadget
+179.0,male,married,none,BA,50.0,64.0,Vermont,family,mass-consumer electronics,48.0,175.0,46.0,late,13.0,saving favorite shows to watch as a family
+180.0,male,single,professional,PhD,30.0,29.0,New Mexico,single,retail,35.0,101.0,10.0,early,5.0,programming/interactive features
+181.0,female,married,none,none,32.0,67.0,Maryland,family,retail,20.0,65.0,43.0,early,1.0,cool gadget
+182.0,female,married,professional,MA,26.0,47.0,North Dakota,family,discount,20.0,46.0,7.0,early,2.0,schedule control
+183.0,female,married,professional,none,50.0,78.0,Delaware,family,mass-consumer electronics,40.0,161.0,43.0,late,11.0,saving favorite shows to watch as a family
+184.0,female,married,professional,none,36.0,54.0,Illinois,single,discount,12.0,23.0,3.0,early,2.0,schedule control
+185.0,male,single,professional,none,36.0,27.0,Vermont,single,discount,30.0,114.0,30.0,early,0.0,programming/interactive features
+186.0,female,single,none,none,31.0,70.0,New York,single,retail,14.0,26.0,11.0,early,0.0,time shifting
+187.0,male,married,none,BA,37.0,49.0,Florida,single,retail,16.0,41.0,19.0,early,1.0,cool gadget
+188.0,male,married,professional,BA,50.0,30.0,New York,family,specialty stores,48.0,170.0,2.0,early,1.0,time shifting
+189.0,male,married,professional,BA,57.0,61.0,Vermont,family,specialty stores,67.0,278.0,3.0,early,1.0,cool gadget
+190.0,female,married,none,BA,32.0,62.0,Tennessee,family,discount,23.0,33.0,19.0,early,1.0,cool gadget
+191.0,female,single,professional,MA,29.0,25.0,Louisiana,single,retail,33.0,156.0,2.0,early,4.0,programming/interactive features
+192.0,female,married,none,none,47.0,79.0,Pennsylvania,family,mass-consumer electronics,44.0,182.0,14.0,late,13.0,saving favorite shows to watch as a family
+193.0,female,single,professional,PhD,30.0,24.0,Vermont,single,retail,32.0,96.0,16.0,early,2.0,programming/interactive features
+194.0,female,single,professional,MA,27.0,19.0,Texas,single,retail,27.0,76.0,22.0,early,3.0,programming/interactive features
+195.0,female,married,none,none,27.0,70.0,Massachusetts,family,retail,17.0,49.0,43.0,early,2.0,cool gadget
+196.0,male,single,none,none,32.0,66.0,Delaware,family,discount,15.0,35.0,33.0,early,1.0,schedule control
+197.0,female,married,professional,none,25.0,52.0,Hawaii,family,retail,20.0,62.0,26.0,early,0.0,schedule control
+198.0,male,married,professional,MA,58.0,65.0,Pennsylvania,family,specialty stores,55.0,171.0,3.0,early,2.0,schedule control
+199.0,female,married,none,MA,45.0,43.0,Vermont,family,mass-consumer electronics,41.0,176.0,41.0,late,11.0,saving favorite shows to watch as a family
+200.0,female,married,professional,none,34.0,67.0,Vermont,family,discount,13.0,55.0,40.0,early,1.0,schedule control
+201.0,male,married,professional,MA,51.0,76.0,Colorado,family,mass-consumer electronics,37.0,134.0,22.0,late,3.0,saving favorite shows to watch as a family
+202.0,male,married,none,none,32.0,50.0,California,family,retail,19.0,49.0,12.0,early,1.0,schedule control
+203.0,female,married,professional,none,25.0,63.0,Texas,single,retail,21.0,90.0,9.0,early,0.0,time shifting
+204.0,male,married,professional,MA,55.0,50.0,Tennessee,family,specialty stores,57.0,182.0,15.0,early,1.0,time shifting
+205.0,female,married,professional,BA,52.0,37.0,Connecticut,family,specialty stores,33.0,82.0,8.0,early,0.0,schedule control
+206.0,female,married,professional,none,28.0,67.0,Colorado,single,retail,18.0,86.0,31.0,early,2.0,cool gadget
+207.0,male,married,professional,none,29.0,64.0,New York,single,retail,14.0,64.0,39.0,early,1.0,time shifting
+208.0,male,married,professional,MA,45.0,24.0,Vermont,family,specialty stores,65.0,211.0,15.0,early,1.0,cool gadget
+209.0,male,married,none,none,27.0,74.0,Connecticut,family,discount,22.0,78.0,39.0,early,1.0,time shifting
+210.0,male,married,none,none,26.0,74.0,Maryland,single,retail,16.0,55.0,41.0,early,1.0,cool gadget
+211.0,male,single,professional,PhD,28.0,19.0,Delaware,single,web (ebay),39.0,75.0,9.0,early,3.0,programming/interactive features
+212.0,female,married,professional,none,27.0,38.0,Washington,single,discount,16.0,37.0,30.0,early,2.0,cool gadget
+213.0,male,single,professional,none,31.0,67.0,New Hampshire,family,discount,15.0,45.0,34.0,early,1.0,cool gadget
+214.0,male,married,none,BA,25.0,33.0,Idaho,family,retail,19.0,38.0,29.0,early,2.0,cool gadget
+215.0,male,single,professional,none,28.0,75.0,Missouri,family,discount,22.0,97.0,9.0,early,1.0,schedule control
+216.0,female,married,none,BA,49.0,39.0,Nevada,family,mass-consumer electronics,45.0,84.0,43.0,late,2.0,saving favorite shows to watch as a family
+217.0,female,married,none,none,28.0,27.0,South Carolina,single,retail,16.0,32.0,14.0,early,2.0,schedule control
+218.0,female,married,professional,BA,51.0,57.0,Colorado,family,specialty stores,43.0,76.0,7.0,early,2.0,time shifting
+219.0,female,single,professional,none,32.0,70.0,Alabama,single,discount,13.0,26.0,29.0,early,0.0,cool gadget
+220.0,male,single,professional,PhD,35.0,26.0,Connecticut,single,retail,33.0,93.0,45.0,early,5.0,programming/interactive features
+221.0,female,married,professional,BA,55.0,40.0,Pennsylvania,family,specialty stores,47.0,109.0,3.0,early,0.0,schedule control
+222.0,male,married,professional,none,27.0,69.0,New Jersey,single,retail,18.0,85.0,18.0,early,1.0,time shifting
+223.0,female,married,none,none,28.0,44.0,Washington,single,retail,20.0,56.0,9.0,early,1.0,time shifting
+224.0,female,married,professional,none,33.0,53.0,Maryland,single,discount,15.0,28.0,37.0,early,1.0,cool gadget
+225.0,male,married,professional,MA,58.0,67.0,Hawaii,family,specialty stores,74.0,343.0,12.0,early,2.0,cool gadget
+226.0,female,married,none,BA,34.0,34.0,Washington,single,discount,14.0,69.0,34.0,early,1.0,time shifting
+227.0,female,married,none,none,47.0,58.0,Pennsylvania,family,mass-consumer electronics,45.0,127.0,30.0,late,2.0,saving favorite shows to watch as a family
+228.0,female,single,professional,none,33.0,18.0,Utah,single,web (ebay),29.0,45.0,12.0,early,3.0,programming/interactive features
+229.0,female,single,professional,BA,47.0,29.0,Michigan,single,mass-consumer electronics,44.0,93.0,24.0,late,13.0,saving favorite shows to watch as a family
+230.0,male,married,professional,BA,44.0,47.0,Illinois,family,mass-consumer electronics,44.0,119.0,23.0,late,12.0,saving favorite shows to watch as a family
+231.0,male,single,professional,BA,26.0,22.0,New Mexico,single,web (ebay),32.0,110.0,21.0,early,5.0,programming/interactive features
+232.0,male,married,professional,none,33.0,76.0,New York,family,discount,13.0,28.0,47.0,early,0.0,time shifting
+233.0,female,married,professional,BA,47.0,61.0,Arizona,family,mass-consumer electronics,35.0,121.0,16.0,late,10.0,saving favorite shows to watch as a family
+234.0,female,married,professional,BA,54.0,74.0,Pennsylvania,family,mass-consumer electronics,41.0,159.0,34.0,late,7.0,saving favorite shows to watch as a family
+235.0,female,married,none,none,29.0,23.0,Florida,family,retail,21.0,42.0,29.0,early,1.0,schedule control
+236.0,male,married,professional,BA,44.0,44.0,Illinois,family,mass-consumer electronics,35.0,55.0,17.0,late,5.0,saving favorite shows to watch as a family
+237.0,female,married,none,none,49.0,61.0,Maryland,family,mass-consumer electronics,38.0,86.0,33.0,late,5.0,saving favorite shows to watch as a family
+238.0,female,single,professional,MA,34.0,30.0,Kentucky,single,retail,32.0,75.0,4.0,early,1.0,programming/interactive features
+239.0,male,married,professional,none,33.0,50.0,Florida,family,discount,17.0,47.0,27.0,early,0.0,schedule control
+240.0,female,married,none,MA,49.0,28.0,Maryland,family,mass-consumer electronics,40.0,124.0,15.0,late,9.0,saving favorite shows to watch as a family
+241.0,male,married,none,none,35.0,32.0,Arkansas,family,discount,16.0,23.0,12.0,early,1.0,time shifting
+242.0,female,single,none,none,29.0,51.0,New Hampshire,single,retail,21.0,45.0,32.0,early,1.0,schedule control
+243.0,female,married,professional,BA,55.0,23.0,New Hampshire,family,specialty stores,61.0,258.0,16.0,early,1.0,time shifting
+244.0,male,married,professional,BA,56.0,56.0,Vermont,family,specialty stores,71.0,87.0,10.0,early,1.0,schedule control
+245.0,male,single,professional,BA,57.0,68.0,New York,single,specialty stores,66.0,312.0,14.0,early,1.0,time shifting
+246.0,female,married,none,none,24.0,51.0,West Virginia,family,discount,18.0,72.0,46.0,early,0.0,schedule control
+247.0,female,married,professional,MA,55.0,38.0,Idaho,family,specialty stores,38.0,115.0,16.0,early,1.0,schedule control
+248.0,female,married,none,none,26.0,38.0,California,single,retail,17.0,58.0,11.0,early,1.0,cool gadget
+249.0,male,married,none,BA,51.0,36.0,Colorado,family,mass-consumer electronics,50.0,102.0,42.0,late,5.0,saving favorite shows to watch as a family
+250.0,female,married,none,none,26.0,31.0,Maryland,single,retail,18.0,53.0,11.0,early,0.0,schedule control
+251.0,female,single,professional,BA,34.0,29.0,Hawaii,single,discount,34.0,166.0,36.0,early,2.0,programming/interactive features
+252.0,male,married,professional,none,46.0,77.0,Vermont,family,mass-consumer electronics,45.0,146.0,43.0,late,0.0,saving favorite shows to watch as a family
+253.0,female,married,professional,none,29.0,51.0,Colorado,single,discount,14.0,44.0,9.0,early,1.0,schedule control
+254.0,female,single,professional,MA,55.0,33.0,North Dakota,single,specialty stores,82.0,165.0,15.0,early,1.0,time shifting
+255.0,female,married,none,none,26.0,59.0,Wisconsin,family,discount,12.0,37.0,44.0,early,2.0,time shifting
+256.0,male,single,professional,none,33.0,24.0,Missouri,single,web (ebay),37.0,131.0,23.0,early,4.0,programming/interactive features
+257.0,male,married,professional,BA,50.0,26.0,Rhode Island,family,specialty stores,71.0,267.0,11.0,early,2.0,time shifting
+258.0,female,married,professional,none,28.0,72.0,Arizona,family,retail,20.0,53.0,27.0,early,1.0,time shifting
+259.0,male,married,none,BA,49.0,60.0,Nevada,family,mass-consumer electronics,38.0,97.0,23.0,late,11.0,saving favorite shows to watch as a family
+260.0,male,married,professional,none,51.0,30.0,New Hampshire,family,specialty stores,76.0,377.0,9.0,early,1.0,schedule control
+261.0,female,single,professional,PhD,54.0,50.0,North Dakota,single,specialty stores,46.0,58.0,11.0,early,0.0,cool gadget
+262.0,male,single,professional,BA,59.0,69.0,Delaware,single,specialty stores,84.0,383.0,7.0,early,0.0,schedule control
+263.0,male,married,professional,none,30.0,57.0,Indiana,single,retail,19.0,89.0,40.0,early,2.0,schedule control
+264.0,female,married,none,none,46.0,77.0,Rhode Island,family,mass-consumer electronics,33.0,139.0,26.0,late,1.0,saving favorite shows to watch as a family
+265.0,female,married,none,none,34.0,49.0,New York,single,retail,14.0,21.0,17.0,early,1.0,time shifting
+266.0,male,married,professional,none,36.0,33.0,Massachusetts,single,discount,16.0,34.0,2.0,early,2.0,time shifting
+267.0,female,married,professional,none,53.0,64.0,Delaware,family,mass-consumer electronics,35.0,85.0,21.0,late,12.0,saving favorite shows to watch as a family
+268.0,female,married,professional,BA,23.0,45.0,Maryland,family,discount,18.0,68.0,3.0,early,1.0,time shifting
+269.0,female,single,professional,MA,30.0,21.0,Nevada,single,web (ebay),28.0,46.0,37.0,early,3.0,programming/interactive features
+270.0,male,married,professional,none,28.0,42.0,Rhode Island,single,discount,17.0,67.0,47.0,early,1.0,cool gadget
+271.0,male,married,professional,BA,55.0,49.0,Hawaii,family,specialty stores,49.0,75.0,7.0,early,1.0,cool gadget
+272.0,female,married,none,BA,28.0,54.0,Delaware,family,discount,20.0,73.0,8.0,early,0.0,time shifting
+273.0,female,married,professional,none,29.0,60.0,Massachusetts,single,retail,15.0,46.0,12.0,early,1.0,cool gadget
+274.0,female,married,professional,none,30.0,34.0,Colorado,family,retail,9.0,38.0,19.0,early,2.0,schedule control
+275.0,male,single,professional,BA,51.0,40.0,Arkansas,single,mass-consumer electronics,37.0,144.0,18.0,late,7.0,saving favorite shows to watch as a family
+276.0,female,married,professional,PhD,44.0,47.0,New York,family,mass-consumer electronics,43.0,199.0,30.0,late,4.0,saving favorite shows to watch as a family
+277.0,female,married,professional,none,36.0,74.0,Georgia,single,discount,19.0,87.0,6.0,early,0.0,time shifting
+278.0,female,married,professional,none,25.0,35.0,California,family,retail,21.0,51.0,47.0,early,0.0,schedule control
+279.0,female,single,none,BA,29.0,76.0,Illinois,family,retail,24.0,92.0,40.0,early,0.0,schedule control
+280.0,male,married,professional,BA,56.0,56.0,Delaware,family,specialty stores,71.0,133.0,11.0,early,2.0,time shifting
+281.0,female,single,none,none,30.0,42.0,Maryland,single,retail,14.0,18.0,19.0,early,1.0,schedule control
+282.0,female,married,none,none,30.0,67.0,North Dakota,family,retail,15.0,61.0,16.0,early,0.0,schedule control
+283.0,female,married,professional,none,56.0,75.0,Massachusetts,family,mass-consumer electronics,31.0,95.0,21.0,late,2.0,saving favorite shows to watch as a family
+284.0,male,married,none,none,28.0,33.0,New Hampshire,family,retail,20.0,60.0,35.0,early,1.0,time shifting
+285.0,male,married,none,none,49.0,60.0,Tennessee,family,mass-consumer electronics,40.0,186.0,30.0,late,2.0,saving favorite shows to watch as a family
+286.0,male,single,professional,MA,48.0,41.0,Oregon,single,mass-consumer electronics,43.0,150.0,21.0,late,9.0,saving favorite shows to watch as a family
+287.0,male,married,professional,none,33.0,76.0,Washington,family,discount,14.0,50.0,26.0,early,1.0,time shifting
+288.0,female,married,none,BA,34.0,43.0,Pennsylvania,family,discount,18.0,81.0,40.0,early,2.0,schedule control
+289.0,female,married,none,MA,50.0,47.0,Florida,family,mass-consumer electronics,47.0,200.0,45.0,late,8.0,saving favorite shows to watch as a family
+290.0,male,married,professional,BA,34.0,65.0,Connecticut,family,retail,19.0,64.0,28.0,early,2.0,cool gadget
+291.0,male,married,professional,PhD,45.0,48.0,Rhode Island,family,mass-consumer electronics,29.0,53.0,35.0,late,2.0,saving favorite shows to watch as a family
+292.0,male,married,professional,none,28.0,76.0,Rhode Island,single,discount,19.0,39.0,40.0,early,1.0,cool gadget
+293.0,male,married,professional,PhD,52.0,34.0,Washington,family,specialty stores,67.0,306.0,4.0,early,1.0,cool gadget
+294.0,female,single,professional,PhD,52.0,25.0,Virginia,single,specialty stores,25.0,31.0,14.0,early,1.0,schedule control
+295.0,female,single,none,none,33.0,69.0,New Jersey,single,retail,20.0,61.0,48.0,early,1.0,cool gadget
+296.0,male,single,professional,none,29.0,27.0,New Hampshire,single,discount,33.0,58.0,12.0,early,5.0,programming/interactive features
+297.0,female,single,professional,none,24.0,27.0,Tennessee,single,retail,32.0,158.0,17.0,early,3.0,programming/interactive features
+298.0,male,married,professional,none,28.0,38.0,Maryland,single,retail,19.0,74.0,28.0,early,2.0,schedule control
+299.0,male,married,professional,PhD,29.0,65.0,Arizona,single,discount,16.0,49.0,25.0,early,1.0,cool gadget
+300.0,female,single,professional,BA,31.0,19.0,Connecticut,single,discount,26.0,77.0,23.0,early,2.0,programming/interactive features
+301.0,male,single,professional,none,30.0,77.0,Texas,family,retail,19.0,26.0,44.0,early,2.0,time shifting
+302.0,female,married,none,PhD,44.0,37.0,Maryland,family,mass-consumer electronics,47.0,177.0,16.0,late,9.0,saving favorite shows to watch as a family
+303.0,female,married,none,none,27.0,56.0,Massachusetts,family,discount,10.0,13.0,24.0,early,1.0,cool gadget
+304.0,female,married,professional,MA,50.0,48.0,New Jersey,family,mass-consumer electronics,34.0,47.0,46.0,late,2.0,saving favorite shows to watch as a family
+305.0,male,single,professional,MA,54.0,41.0,Maine,single,specialty stores,88.0,276.0,8.0,early,0.0,cool gadget
+306.0,female,married,professional,MA,55.0,61.0,New Hampshire,family,specialty stores,52.0,77.0,12.0,early,2.0,time shifting
+307.0,male,married,none,none,21.0,67.0,North Dakota,family,retail,19.0,82.0,32.0,early,1.0,schedule control
+308.0,female,married,professional,none,31.0,58.0,Colorado,single,discount,23.0,99.0,23.0,early,1.0,cool gadget
+309.0,female,single,professional,BA,55.0,71.0,Texas,single,specialty stores,51.0,200.0,10.0,early,0.0,schedule control
+310.0,female,single,professional,BA,27.0,26.0,New Hampshire,single,retail,35.0,59.0,46.0,early,6.0,programming/interactive features
+311.0,male,married,professional,none,35.0,49.0,New Hampshire,single,retail,16.0,59.0,36.0,early,0.0,schedule control
+312.0,female,married,none,BA,46.0,65.0,New York,family,mass-consumer electronics,43.0,135.0,36.0,late,2.0,saving favorite shows to watch as a family
+313.0,female,married,professional,none,37.0,47.0,Washington,single,retail,20.0,98.0,27.0,early,0.0,time shifting
+314.0,female,married,professional,none,34.0,27.0,Connecticut,single,discount,26.0,95.0,31.0,early,1.0,cool gadget
+315.0,female,married,none,none,28.0,26.0,New York,family,discount,11.0,47.0,10.0,early,1.0,time shifting
+316.0,male,married,professional,PhD,26.0,72.0,Maryland,single,discount,16.0,46.0,33.0,early,2.0,schedule control
+317.0,female,married,none,none,28.0,38.0,New York,single,discount,19.0,53.0,20.0,early,2.0,schedule control
+318.0,female,single,professional,none,29.0,51.0,New Hampshire,family,retail,14.0,61.0,5.0,early,0.0,schedule control
+319.0,male,single,professional,MA,30.0,22.0,California,single,retail,38.0,55.0,34.0,early,4.0,programming/interactive features
+320.0,female,single,professional,BA,29.0,76.0,Idaho,family,retail,13.0,22.0,29.0,early,1.0,time shifting
+321.0,female,married,none,none,50.0,50.0,Hawaii,family,mass-consumer electronics,36.0,64.0,41.0,late,0.0,saving favorite shows to watch as a family
+322.0,male,married,none,none,26.0,36.0,Pennsylvania,family,retail,17.0,45.0,11.0,early,1.0,time shifting
+323.0,female,single,professional,BA,53.0,44.0,Kentucky,single,specialty stores,83.0,361.0,3.0,early,1.0,cool gadget
+324.0,female,married,professional,MA,34.0,44.0,Massachusetts,family,discount,17.0,72.0,1.0,early,0.0,time shifting
+325.0,male,married,none,BA,49.0,76.0,Washington,family,mass-consumer electronics,35.0,47.0,21.0,late,1.0,saving favorite shows to watch as a family
+326.0,male,single,professional,MA,48.0,27.0,Oregon,single,mass-consumer electronics,37.0,99.0,19.0,late,5.0,saving favorite shows to watch as a family
+327.0,male,single,none,none,28.0,79.0,Tennessee,single,retail,14.0,45.0,17.0,early,2.0,schedule control
+328.0,male,married,none,none,35.0,45.0,Arizona,family,discount,13.0,36.0,26.0,early,2.0,schedule control
+329.0,male,married,professional,MA,48.0,22.0,Nevada,family,specialty stores,55.0,202.0,3.0,early,0.0,cool gadget
+330.0,female,married,professional,none,24.0,53.0,Georgia,single,retail,20.0,71.0,42.0,early,2.0,cool gadget
+331.0,male,single,professional,none,31.0,28.0,Oregon,single,discount,34.0,77.0,39.0,early,3.0,programming/interactive features
+332.0,female,married,professional,none,26.0,60.0,Colorado,single,retail,16.0,45.0,25.0,early,1.0,cool gadget
+333.0,male,single,professional,none,27.0,54.0,New Jersey,single,retail,19.0,23.0,7.0,early,1.0,schedule control
+334.0,male,single,none,none,34.0,63.0,New Jersey,single,discount,15.0,75.0,40.0,early,1.0,time shifting
+335.0,female,single,professional,BA,53.0,39.0,Mississippi,single,specialty stores,39.0,69.0,14.0,early,1.0,cool gadget
+336.0,male,single,professional,BA,32.0,25.0,Delaware,single,discount,31.0,47.0,6.0,early,2.0,programming/interactive features
+337.0,female,single,professional,BA,56.0,37.0,Oregon,single,specialty stores,46.0,118.0,6.0,early,1.0,time shifting
+338.0,male,married,professional,none,58.0,64.0,Delaware,family,specialty stores,54.0,102.0,5.0,early,2.0,time shifting
+339.0,female,married,none,none,36.0,51.0,Pennsylvania,single,discount,21.0,64.0,31.0,early,1.0,time shifting
+340.0,female,married,none,none,45.0,57.0,Maine,family,mass-consumer electronics,50.0,122.0,13.0,late,11.0,saving favorite shows to watch as a family
+341.0,female,married,professional,none,35.0,26.0,Illinois,family,retail,15.0,73.0,23.0,early,1.0,cool gadget
+342.0,male,single,professional,BA,30.0,25.0,Washington,single,discount,35.0,165.0,48.0,early,0.0,programming/interactive features
+343.0,male,married,professional,none,60.0,80.0,New York,family,specialty stores,72.0,94.0,14.0,early,1.0,schedule control
+344.0,female,single,professional,BA,34.0,32.0,Vermont,family,discount,19.0,76.0,46.0,early,2.0,schedule control
+345.0,male,married,none,none,25.0,34.0,New Hampshire,single,retail,15.0,33.0,39.0,early,2.0,cool gadget
+346.0,male,married,professional,BA,46.0,61.0,Pennsylvania,family,mass-consumer electronics,47.0,130.0,46.0,late,2.0,saving favorite shows to watch as a family
+347.0,male,single,professional,none,30.0,32.0,Colorado,single,retail,12.0,39.0,43.0,early,1.0,time shifting
+348.0,male,married,none,none,30.0,55.0,Arizona,single,retail,18.0,86.0,5.0,early,1.0,cool gadget
+349.0,male,single,professional,none,54.0,71.0,New Hampshire,single,specialty stores,60.0,164.0,13.0,early,1.0,time shifting
+350.0,female,single,professional,none,34.0,23.0,Indiana,single,retail,37.0,183.0,30.0,early,2.0,programming/interactive features
+351.0,male,married,professional,BA,26.0,60.0,Hawaii,single,discount,18.0,41.0,40.0,early,1.0,cool gadget
+352.0,male,married,professional,none,58.0,63.0,New York,family,specialty stores,58.0,223.0,8.0,early,1.0,cool gadget
+353.0,male,single,professional,BA,30.0,21.0,Utah,single,discount,32.0,119.0,5.0,early,2.0,programming/interactive features
+354.0,female,married,none,PhD,55.0,64.0,Vermont,family,mass-consumer electronics,40.0,129.0,37.0,late,3.0,saving favorite shows to watch as a family
+355.0,female,married,professional,none,42.0,51.0,California,family,mass-consumer electronics,38.0,146.0,28.0,late,2.0,saving favorite shows to watch as a family
+356.0,male,single,professional,none,30.0,52.0,Alabama,single,discount,14.0,52.0,44.0,early,1.0,schedule control
+357.0,female,married,professional,BA,60.0,48.0,Vermont,family,specialty stores,42.0,76.0,10.0,early,1.0,time shifting
+358.0,male,married,professional,none,28.0,67.0,Idaho,single,discount,18.0,29.0,12.0,early,1.0,cool gadget
+359.0,male,married,professional,BA,28.0,59.0,Georgia,family,retail,17.0,85.0,10.0,early,0.0,cool gadget
+360.0,male,married,professional,BA,62.0,80.0,Maine,family,specialty stores,67.0,119.0,11.0,early,2.0,schedule control
+361.0,female,married,professional,none,27.0,69.0,New York,single,discount,20.0,25.0,13.0,early,2.0,cool gadget
+362.0,male,married,professional,MA,45.0,66.0,Idaho,family,specialty stores,55.0,181.0,14.0,early,2.0,time shifting
+363.0,male,single,professional,none,29.0,20.0,Louisiana,single,web (ebay),34.0,155.0,13.0,early,5.0,programming/interactive features
+364.0,female,married,professional,none,29.0,67.0,Arizona,family,discount,17.0,64.0,14.0,early,1.0,time shifting
+365.0,female,single,professional,none,35.0,54.0,Tennessee,single,retail,19.0,36.0,18.0,early,1.0,cool gadget
+366.0,male,single,professional,none,31.0,73.0,Connecticut,single,retail,17.0,44.0,4.0,early,1.0,schedule control
+367.0,male,married,professional,BA,28.0,49.0,Colorado,family,retail,20.0,58.0,34.0,early,2.0,time shifting
+368.0,female,married,professional,MA,61.0,48.0,Connecticut,family,specialty stores,45.0,222.0,12.0,early,2.0,time shifting
+369.0,male,married,professional,PhD,51.0,72.0,California,family,mass-consumer electronics,34.0,59.0,24.0,late,11.0,saving favorite shows to watch as a family
+370.0,male,married,professional,BA,53.0,38.0,Vermont,family,specialty stores,54.0,240.0,4.0,early,1.0,schedule control
+371.0,female,married,professional,none,31.0,63.0,Maine,family,discount,15.0,55.0,20.0,early,1.0,cool gadget
+372.0,female,married,none,none,31.0,25.0,Rhode Island,single,discount,15.0,39.0,48.0,early,2.0,time shifting
+373.0,female,single,none,none,33.0,40.0,Wisconsin,family,retail,19.0,36.0,33.0,early,0.0,time shifting
+374.0,male,married,none,none,40.0,72.0,Maryland,family,mass-consumer electronics,46.0,128.0,46.0,late,1.0,saving favorite shows to watch as a family
+375.0,female,single,professional,none,27.0,24.0,New York,family,discount,16.0,48.0,29.0,early,0.0,cool gadget
+376.0,female,single,professional,MA,30.0,21.0,Nevada,single,web (ebay),33.0,52.0,13.0,early,5.0,programming/interactive features
+377.0,male,single,professional,BA,30.0,21.0,South Carolina,single,retail,35.0,119.0,33.0,early,6.0,programming/interactive features
+378.0,male,married,professional,BA,25.0,29.0,California,single,retail,15.0,30.0,17.0,early,1.0,schedule control
+379.0,female,single,professional,BA,55.0,48.0,Georgia,single,specialty stores,71.0,185.0,9.0,early,0.0,cool gadget
+380.0,male,single,professional,MA,32.0,26.0,Pennsylvania,single,retail,28.0,95.0,14.0,early,1.0,programming/interactive features
+381.0,female,married,professional,BA,26.0,41.0,Colorado,single,retail,15.0,32.0,17.0,early,2.0,time shifting
+382.0,male,married,none,BA,29.0,53.0,Delaware,single,discount,15.0,34.0,28.0,early,1.0,time shifting
+383.0,female,single,professional,BA,31.0,25.0,North Dakota,single,retail,39.0,137.0,10.0,early,6.0,programming/interactive features
+384.0,male,married,none,none,34.0,33.0,Tennessee,single,discount,17.0,37.0,5.0,early,0.0,cool gadget
+385.0,female,single,professional,none,52.0,59.0,Montana,single,specialty stores,69.0,298.0,6.0,early,0.0,time shifting
+386.0,male,married,professional,BA,54.0,43.0,Illinois,family,specialty stores,71.0,351.0,12.0,early,2.0,schedule control
+387.0,male,married,none,none,36.0,60.0,Tennessee,single,retail,18.0,72.0,5.0,early,1.0,schedule control
+388.0,male,single,none,BA,45.0,57.0,Missouri,single,mass-consumer electronics,51.0,125.0,32.0,late,11.0,saving favorite shows to watch as a family
+389.0,female,married,professional,none,27.0,26.0,New Jersey,single,retail,18.0,61.0,40.0,early,0.0,time shifting
+390.0,male,married,professional,BA,55.0,47.0,Illinois,family,specialty stores,58.0,89.0,11.0,early,1.0,time shifting
+391.0,male,married,professional,MA,28.0,25.0,Montana,single,discount,27.0,126.0,29.0,early,2.0,programming/interactive features
+392.0,female,married,professional,BA,33.0,44.0,Illinois,single,retail,20.0,91.0,29.0,early,2.0,cool gadget
+393.0,female,single,none,PhD,35.0,63.0,Hawaii,family,retail,18.0,78.0,41.0,early,2.0,cool gadget
+394.0,male,married,professional,BA,57.0,62.0,California,family,specialty stores,60.0,128.0,15.0,early,1.0,cool gadget
+395.0,male,single,professional,BA,28.0,24.0,North Dakota,single,retail,36.0,124.0,23.0,early,5.0,programming/interactive features
+396.0,male,married,none,BA,27.0,35.0,Nevada,single,retail,18.0,22.0,32.0,early,1.0,cool gadget
+397.0,female,married,professional,BA,49.0,28.0,Delaware,family,mass-consumer electronics,40.0,111.0,44.0,late,11.0,saving favorite shows to watch as a family
+398.0,female,married,professional,none,29.0,68.0,California,family,discount,18.0,42.0,9.0,early,1.0,schedule control
+399.0,female,married,professional,none,26.0,55.0,Maine,single,retail,16.0,28.0,2.0,early,2.0,cool gadget
+400.0,male,married,professional,MA,58.0,64.0,Pennsylvania,family,specialty stores,76.0,137.0,12.0,early,0.0,cool gadget
+401.0,female,married,professional,none,36.0,74.0,New Mexico,single,retail,16.0,44.0,41.0,early,0.0,schedule control
+402.0,female,single,professional,PhD,28.0,27.0,Nevada,single,web (ebay),28.0,42.0,24.0,early,3.0,programming/interactive features
+403.0,male,married,none,none,24.0,35.0,Delaware,family,retail,22.0,76.0,43.0,early,1.0,cool gadget
+404.0,female,single,none,none,49.0,41.0,Mississippi,single,mass-consumer electronics,36.0,106.0,38.0,late,2.0,saving favorite shows to watch as a family
+405.0,male,married,professional,PhD,47.0,50.0,Tennessee,family,mass-consumer electronics,43.0,165.0,24.0,late,11.0,saving favorite shows to watch as a family
+406.0,male,single,professional,BA,28.0,24.0,Alabama,single,retail,32.0,123.0,32.0,early,1.0,programming/interactive features
+407.0,female,single,professional,MA,27.0,20.0,Minnesota,single,discount,31.0,112.0,25.0,early,5.0,programming/interactive features
+408.0,male,married,professional,PhD,28.0,36.0,Georgia,family,retail,22.0,28.0,5.0,early,1.0,time shifting
+409.0,male,married,professional,PhD,48.0,76.0,Maryland,family,mass-consumer electronics,44.0,61.0,15.0,late,11.0,saving favorite shows to watch as a family
+410.0,female,single,none,BA,33.0,48.0,Colorado,single,discount,17.0,40.0,7.0,early,2.0,schedule control
+411.0,female,single,professional,BA,60.0,50.0,West Virginia,single,specialty stores,65.0,207.0,12.0,early,2.0,time shifting
+412.0,male,single,none,none,30.0,47.0,Massachusetts,single,retail,17.0,63.0,46.0,early,0.0,cool gadget
+413.0,male,married,none,none,34.0,39.0,California,family,retail,19.0,52.0,27.0,early,0.0,schedule control
+414.0,male,married,professional,BA,58.0,64.0,Arizona,family,specialty stores,60.0,258.0,2.0,early,2.0,schedule control
+415.0,female,married,none,none,23.0,54.0,New York,single,discount,16.0,63.0,18.0,early,0.0,schedule control
+416.0,female,married,professional,none,46.0,80.0,Washington,family,mass-consumer electronics,35.0,171.0,42.0,late,4.0,saving favorite shows to watch as a family
+417.0,female,single,professional,BA,60.0,43.0,Virginia,single,specialty stores,39.0,124.0,7.0,early,1.0,time shifting
+418.0,female,married,professional,none,29.0,77.0,Georgia,family,discount,17.0,41.0,39.0,early,1.0,cool gadget
+419.0,male,married,professional,BA,35.0,33.0,New York,family,discount,16.0,25.0,35.0,early,1.0,schedule control
+420.0,male,married,professional,PhD,46.0,22.0,New York,family,specialty stores,73.0,255.0,3.0,early,1.0,time shifting
+421.0,female,married,professional,none,33.0,56.0,Rhode Island,single,discount,14.0,58.0,24.0,early,2.0,schedule control
+422.0,male,married,professional,none,28.0,56.0,Kansas,family,retail,17.0,47.0,14.0,early,1.0,cool gadget
+423.0,female,married,professional,none,31.0,50.0,Delaware,family,retail,18.0,27.0,34.0,early,0.0,time shifting
+424.0,male,married,professional,PhD,58.0,65.0,Maine,family,specialty stores,85.0,182.0,9.0,early,1.0,schedule control
+425.0,male,married,professional,none,31.0,65.0,Pennsylvania,single,retail,13.0,23.0,16.0,early,1.0,schedule control
+426.0,female,single,professional,PhD,29.0,19.0,New Jersey,single,web (ebay),33.0,73.0,42.0,early,3.0,programming/interactive features
+427.0,female,single,professional,MA,31.0,22.0,Idaho,single,discount,35.0,99.0,24.0,early,1.0,programming/interactive features
+428.0,male,married,professional,BA,50.0,24.0,New Hampshire,family,specialty stores,54.0,171.0,7.0,early,1.0,schedule control
+429.0,female,single,professional,MA,28.0,23.0,New Jersey,single,discount,33.0,96.0,38.0,early,6.0,programming/interactive features
+430.0,female,married,none,MA,51.0,53.0,Arizona,family,mass-consumer electronics,44.0,199.0,27.0,late,1.0,saving favorite shows to watch as a family
+431.0,male,married,professional,none,28.0,55.0,Connecticut,single,discount,17.0,54.0,3.0,early,1.0,time shifting
+432.0,male,married,none,none,33.0,59.0,Pennsylvania,family,discount,16.0,77.0,34.0,early,2.0,time shifting
+433.0,female,single,professional,BA,34.0,26.0,Arizona,single,web (ebay),34.0,122.0,2.0,early,4.0,programming/interactive features
+434.0,female,married,none,none,28.0,55.0,Nevada,single,retail,12.0,59.0,41.0,early,0.0,schedule control
+435.0,male,married,professional,none,50.0,33.0,Arizona,family,mass-consumer electronics,47.0,96.0,34.0,late,1.0,saving favorite shows to watch as a family
+436.0,female,married,none,none,32.0,28.0,Massachusetts,family,retail,21.0,79.0,33.0,early,1.0,cool gadget
+437.0,male,married,professional,MA,55.0,53.0,Pennsylvania,family,mass-consumer electronics,37.0,83.0,30.0,late,8.0,saving favorite shows to watch as a family
+438.0,male,married,professional,none,39.0,79.0,Tennessee,family,retail,14.0,53.0,1.0,early,1.0,time shifting
+439.0,female,married,none,none,43.0,75.0,California,family,mass-consumer electronics,42.0,161.0,13.0,late,1.0,saving favorite shows to watch as a family
+440.0,female,married,none,BA,43.0,72.0,Massachusetts,family,mass-consumer electronics,39.0,54.0,14.0,late,13.0,saving favorite shows to watch as a family
+441.0,male,married,professional,BA,730.0,80.0,Nevada,family,specialty stores,65.0,137.0,14.0,early,1.0,schedule control
+442.0,male,married,professional,none,59.0,70.0,New York,family,specialty stores,50.0,99.0,5.0,early,1.0,time shifting
+443.0,male,married,professional,none,32.0,50.0,Florida,family,discount,16.0,60.0,19.0,early,1.0,cool gadget
+444.0,female,married,professional,MA,49.0,71.0,Hawaii,family,mass-consumer electronics,46.0,203.0,41.0,late,4.0,saving favorite shows to watch as a family
+445.0,male,married,professional,BA,56.0,52.0,New York,family,specialty stores,63.0,154.0,2.0,early,2.0,cool gadget
+446.0,female,married,professional,none,32.0,42.0,Idaho,family,discount,18.0,75.0,16.0,early,2.0,cool gadget
+447.0,male,married,professional,BA,54.0,45.0,New Hampshire,family,specialty stores,59.0,221.0,12.0,early,1.0,schedule control
+448.0,female,single,professional,MA,29.0,20.0,Michigan,single,web (ebay),31.0,35.0,44.0,early,2.0,programming/interactive features
+449.0,male,single,professional,PhD,33.0,27.0,New York,single,discount,34.0,118.0,24.0,early,3.0,programming/interactive features
+450.0,female,single,professional,none,32.0,23.0,Colorado,family,discount,18.0,47.0,4.0,early,2.0,schedule control
+451.0,female,married,professional,BA,53.0,28.0,California,family,mass-consumer electronics,40.0,187.0,18.0,late,6.0,saving favorite shows to watch as a family
+452.0,male,single,professional,BA,27.0,63.0,Connecticut,family,retail,19.0,21.0,31.0,early,2.0,schedule control
+453.0,male,single,professional,MA,30.0,39.0,California,single,retail,19.0,56.0,27.0,early,1.0,cool gadget
+454.0,female,married,none,BA,29.0,26.0,Connecticut,single,retail,17.0,47.0,11.0,early,0.0,schedule control
+455.0,male,married,professional,PhD,51.0,38.0,Pennsylvania,family,mass-consumer electronics,40.0,116.0,33.0,late,0.0,saving favorite shows to watch as a family
+456.0,male,married,professional,BA,52.0,32.0,Arizona,family,specialty stores,52.0,214.0,4.0,early,1.0,time shifting
+457.0,female,single,professional,BA,29.0,22.0,Kentucky,single,retail,35.0,83.0,8.0,early,4.0,programming/interactive features
+458.0,female,married,professional,MA,47.0,35.0,Rhode Island,family,mass-consumer electronics,50.0,209.0,46.0,late,7.0,saving favorite shows to watch as a family
+459.0,male,married,none,none,32.0,49.0,Delaware,single,retail,15.0,45.0,26.0,early,0.0,schedule control
+460.0,male,married,professional,none,24.0,53.0,Washington,single,discount,14.0,18.0,45.0,early,1.0,cool gadget
+461.0,male,single,none,none,29.0,56.0,Vermont,single,discount,23.0,42.0,21.0,early,2.0,schedule control
+462.0,male,single,professional,BA,24.0,27.0,North Carolina,single,web (ebay),32.0,126.0,17.0,early,3.0,programming/interactive features
+463.0,female,married,none,MA,49.0,47.0,Arizona,family,mass-consumer electronics,47.0,139.0,14.0,late,4.0,saving favorite shows to watch as a family
+464.0,male,married,none,PhD,48.0,64.0,New Hampshire,family,mass-consumer electronics,39.0,67.0,40.0,late,10.0,saving favorite shows to watch as a family
+465.0,female,married,professional,none,61.0,32.0,New Jersey,family,specialty stores,48.0,117.0,3.0,early,1.0,schedule control
+466.0,female,married,professional,BA,46.0,62.0,New Hampshire,family,mass-consumer electronics,38.0,132.0,24.0,late,0.0,saving favorite shows to watch as a family
+467.0,male,married,professional,MA,52.0,36.0,Delaware,family,specialty stores,60.0,111.0,7.0,early,1.0,schedule control
+468.0,male,single,professional,none,29.0,80.0,Tennessee,single,retail,14.0,56.0,17.0,early,1.0,time shifting
+469.0,male,single,none,none,26.0,67.0,Minnesota,family,discount,22.0,46.0,21.0,early,2.0,cool gadget
+470.0,male,married,professional,BA,59.0,69.0,Tennessee,family,specialty stores,61.0,286.0,14.0,early,2.0,cool gadget
+471.0,male,single,professional,none,29.0,30.0,Washington,single,discount,18.0,39.0,46.0,early,1.0,time shifting
+472.0,male,married,professional,PhD,29.0,67.0,Oklahoma,single,retail,18.0,74.0,25.0,early,1.0,cool gadget
+473.0,male,married,professional,BA,30.0,55.0,Hawaii,single,retail,19.0,35.0,17.0,early,2.0,time shifting
+474.0,female,married,none,PhD,49.0,75.0,Rhode Island,family,mass-consumer electronics,36.0,80.0,35.0,late,6.0,saving favorite shows to watch as a family
+475.0,male,married,professional,none,32.0,48.0,Maryland,family,retail,19.0,28.0,44.0,early,1.0,time shifting
+476.0,male,married,none,none,26.0,75.0,Tennessee,family,discount,14.0,47.0,24.0,early,1.0,cool gadget
+477.0,female,married,professional,none,29.0,23.0,Washington,family,retail,21.0,80.0,31.0,early,0.0,cool gadget
+478.0,male,single,professional,none,23.0,29.0,Montana,single,web (ebay),35.0,114.0,17.0,early,3.0,programming/interactive features
+479.0,male,married,professional,BA,53.0,40.0,California,family,specialty stores,65.0,180.0,14.0,early,2.0,cool gadget
+480.0,female,single,professional,none,30.0,55.0,Maine,family,retail,15.0,55.0,46.0,early,2.0,cool gadget
+481.0,male,married,professional,BA,33.0,78.0,Idaho,single,retail,18.0,66.0,41.0,early,2.0,cool gadget
+482.0,female,married,professional,BA,51.0,28.0,Rhode Island,family,specialty stores,75.0,282.0,5.0,early,1.0,cool gadget
+483.0,male,married,professional,PhD,46.0,56.0,Pennsylvania,family,mass-consumer electronics,54.0,194.0,17.0,late,5.0,saving favorite shows to watch as a family
+484.0,female,married,none,BA,44.0,57.0,Maryland,family,mass-consumer electronics,36.0,173.0,26.0,late,9.0,saving favorite shows to watch as a family
+485.0,female,married,none,BA,49.0,57.0,Pennsylvania,family,mass-consumer electronics,42.0,81.0,47.0,late,5.0,saving favorite shows to watch as a family
+486.0,male,married,professional,none,29.0,24.0,Colorado,single,retail,13.0,51.0,37.0,early,0.0,cool gadget
+487.0,female,married,professional,none,31.0,62.0,Pennsylvania,family,retail,19.0,39.0,10.0,early,0.0,schedule control
+488.0,male,married,none,BA,52.0,48.0,Washington,family,mass-consumer electronics,39.0,62.0,27.0,late,1.0,saving favorite shows to watch as a family
+489.0,male,single,professional,PhD,34.0,22.0,West Virginia,single,discount,34.0,118.0,27.0,early,2.0,programming/interactive features
+490.0,female,single,professional,PhD,49.0,62.0,North Carolina,single,mass-consumer electronics,43.0,123.0,37.0,late,2.0,saving favorite shows to watch as a family
+491.0,female,married,professional,none,30.0,31.0,Delaware,family,retail,24.0,70.0,38.0,early,1.0,cool gadget
+492.0,female,married,professional,PhD,45.0,67.0,Florida,family,mass-consumer electronics,39.0,144.0,21.0,late,7.0,saving favorite shows to watch as a family
+493.0,female,married,none,BA,28.0,65.0,New Mexico,single,retail,15.0,62.0,39.0,early,1.0,cool gadget
+494.0,female,married,none,PhD,33.0,34.0,Delaware,family,retail,18.0,45.0,44.0,early,1.0,time shifting
+495.0,male,married,professional,BA,46.0,39.0,Pennsylvania,family,mass-consumer electronics,45.0,166.0,37.0,late,11.0,saving favorite shows to watch as a family
+496.0,male,married,professional,PhD,29.0,19.0,South Carolina,single,retail,40.0,109.0,21.0,early,1.0,programming/interactive features
+497.0,female,married,professional,BA,52.0,42.0,Connecticut,family,specialty stores,57.0,250.0,15.0,early,1.0,cool gadget
+498.0,female,married,professional,none,29.0,68.0,Massachusetts,family,discount,17.0,74.0,8.0,early,2.0,schedule control
+499.0,male,married,professional,BA,54.0,44.0,New Jersey,family,specialty stores,66.0,139.0,10.0,early,2.0,cool gadget
+500.0,male,married,professional,MA,55.0,46.0,Arizona,family,specialty stores,72.0,252.0,14.0,early,1.0,schedule control
+501.0,female,single,none,none,30.0,58.0,Georgia,single,discount,21.0,71.0,2.0,early,1.0,time shifting
+502.0,male,single,professional,none,24.0,56.0,Maine,family,retail,18.0,58.0,20.0,early,2.0,time shifting
+503.0,male,married,none,MA,29.0,73.0,Colorado,family,discount,19.0,86.0,30.0,early,2.0,cool gadget
+504.0,female,married,none,none,35.0,42.0,Idaho,family,discount,20.0,43.0,40.0,early,0.0,schedule control
+505.0,female,married,professional,BA,31.0,56.0,New Hampshire,family,discount,18.0,43.0,18.0,early,0.0,cool gadget
+506.0,female,married,professional,none,32.0,35.0,Massachusetts,single,retail,18.0,29.0,29.0,early,2.0,cool gadget
+507.0,male,single,professional,none,35.0,66.0,Texas,single,discount,15.0,72.0,43.0,early,1.0,time shifting
+508.0,male,married,professional,none,57.0,59.0,New Hampshire,family,specialty stores,61.0,221.0,14.0,early,1.0,schedule control
+509.0,female,married,none,MA,50.0,54.0,Pennsylvania,family,mass-consumer electronics,46.0,137.0,17.0,late,10.0,saving favorite shows to watch as a family
+510.0,male,married,professional,none,24.0,50.0,Arizona,single,discount,12.0,44.0,36.0,early,2.0,time shifting
+511.0,male,single,professional,none,30.0,27.0,Illinois,single,discount,29.0,94.0,46.0,early,4.0,programming/interactive features
+512.0,male,married,none,BA,25.0,66.0,Iowa,single,discount,20.0,73.0,46.0,early,0.0,cool gadget
+513.0,male,married,professional,none,49.0,24.0,Tennessee,family,specialty stores,49.0,158.0,16.0,early,2.0,cool gadget
+514.0,male,married,none,none,27.0,31.0,Idaho,single,discount,22.0,87.0,3.0,early,0.0,cool gadget
+515.0,female,single,professional,none,32.0,18.0,Alabama,single,discount,29.0,91.0,43.0,early,1.0,programming/interactive features
+516.0,male,married,none,none,28.0,30.0,Georgia,family,discount,17.0,85.0,10.0,early,2.0,schedule control
+517.0,female,married,none,none,47.0,60.0,Pennsylvania,family,mass-consumer electronics,34.0,67.0,32.0,late,1.0,saving favorite shows to watch as a family
+518.0,male,single,professional,BA,54.0,51.0,Colorado,single,specialty stores,54.0,82.0,9.0,early,1.0,time shifting
+519.0,male,married,professional,none,27.0,76.0,Illinois,family,discount,18.0,28.0,17.0,early,0.0,cool gadget
+520.0,male,married,none,none,29.0,61.0,Maine,family,discount,21.0,29.0,11.0,early,1.0,time shifting
+521.0,male,married,professional,none,34.0,38.0,Nevada,family,retail,22.0,59.0,34.0,early,1.0,cool gadget
+522.0,female,married,none,MA,46.0,74.0,New York,family,mass-consumer electronics,46.0,132.0,23.0,late,9.0,saving favorite shows to watch as a family
+523.0,male,married,none,none,34.0,72.0,Maine,family,retail,17.0,43.0,17.0,early,2.0,time shifting
+524.0,female,single,professional,BA,55.0,26.0,Virginia,single,specialty stores,75.0,306.0,5.0,early,0.0,schedule control
+525.0,male,single,professional,PhD,27.0,27.0,Connecticut,single,retail,36.0,128.0,9.0,early,1.0,programming/interactive features
+526.0,female,single,professional,BA,60.0,54.0,Illinois,single,specialty stores,47.0,194.0,1.0,early,1.0,time shifting
+527.0,female,married,none,BA,32.0,41.0,Florida,single,discount,23.0,109.0,38.0,early,0.0,cool gadget
+528.0,female,married,none,none,29.0,60.0,Vermont,single,discount,20.0,98.0,20.0,early,0.0,time shifting
+529.0,male,single,professional,PhD,31.0,29.0,Kentucky,single,web (ebay),31.0,58.0,22.0,early,5.0,programming/interactive features
+530.0,male,married,professional,MA,56.0,52.0,Colorado,family,specialty stores,44.0,73.0,2.0,early,2.0,time shifting
+531.0,male,single,professional,BA,28.0,23.0,Hawaii,family,discount,18.0,69.0,20.0,early,2.0,time shifting
+532.0,female,single,professional,none,28.0,22.0,Louisiana,single,web (ebay),34.0,50.0,32.0,early,4.0,programming/interactive features
+533.0,male,married,professional,BA,58.0,62.0,Arizona,family,specialty stores,54.0,171.0,7.0,early,0.0,cool gadget
+534.0,male,married,none,BA,32.0,37.0,Maryland,family,retail,18.0,58.0,34.0,early,1.0,time shifting
+535.0,female,married,none,none,31.0,69.0,Colorado,family,discount,14.0,63.0,19.0,early,1.0,cool gadget
+536.0,male,married,professional,none,60.0,78.0,Hawaii,family,specialty stores,61.0,183.0,4.0,early,0.0,time shifting
+537.0,female,married,none,none,50.0,52.0,Washington,family,mass-consumer electronics,33.0,87.0,19.0,late,8.0,saving favorite shows to watch as a family
+538.0,male,married,none,none,35.0,57.0,Connecticut,single,discount,15.0,56.0,41.0,early,0.0,time shifting
+539.0,male,married,professional,none,27.0,59.0,Florida,family,discount,19.0,76.0,12.0,early,1.0,cool gadget
+540.0,female,married,none,none,26.0,34.0,New Jersey,family,discount,17.0,54.0,31.0,early,0.0,time shifting
+541.0,male,married,professional,none,27.0,50.0,Wisconsin,single,retail,23.0,57.0,24.0,early,0.0,time shifting
+542.0,female,married,professional,none,33.0,36.0,New York,family,retail,18.0,31.0,19.0,early,1.0,time shifting
+543.0,female,married,none,none,48.0,34.0,Florida,family,mass-consumer electronics,39.0,133.0,17.0,late,5.0,saving favorite shows to watch as a family
+544.0,male,married,professional,none,24.0,76.0,Delaware,single,retail,19.0,41.0,10.0,early,1.0,time shifting
+545.0,female,single,professional,none,27.0,33.0,Tennessee,family,discount,15.0,20.0,37.0,early,2.0,time shifting
+546.0,male,married,professional,PhD,49.0,56.0,Florida,family,mass-consumer electronics,36.0,146.0,33.0,late,10.0,saving favorite shows to watch as a family
+547.0,female,married,none,none,34.0,41.0,Pennsylvania,single,retail,17.0,35.0,29.0,early,1.0,time shifting
+548.0,male,married,professional,none,34.0,56.0,Idaho,single,retail,16.0,46.0,35.0,early,1.0,cool gadget
+549.0,male,married,none,MA,49.0,69.0,New Hampshire,family,mass-consumer electronics,47.0,178.0,31.0,late,3.0,saving favorite shows to watch as a family
+550.0,female,married,professional,none,31.0,51.0,Washington,single,retail,16.0,41.0,6.0,early,1.0,schedule control
+551.0,male,single,professional,BA,26.0,77.0,Florida,single,retail,16.0,64.0,2.0,early,1.0,cool gadget
+552.0,female,single,professional,BA,30.0,30.0,Oregon,single,retail,34.0,90.0,6.0,early,5.0,programming/interactive features
+553.0,female,married,none,MA,33.0,28.0,Massachusetts,single,discount,18.0,68.0,41.0,early,0.0,time shifting
+554.0,male,married,none,none,31.0,40.0,Texas,single,discount,17.0,66.0,35.0,early,1.0,time shifting
+555.0,female,married,professional,none,45.0,72.0,Colorado,family,mass-consumer electronics,44.0,125.0,17.0,late,0.0,saving favorite shows to watch as a family
+556.0,female,single,professional,PhD,26.0,22.0,New Mexico,single,discount,37.0,44.0,45.0,early,4.0,programming/interactive features
+557.0,female,single,professional,MA,35.0,18.0,Florida,single,discount,35.0,84.0,27.0,early,0.0,programming/interactive features
+558.0,female,married,professional,MA,48.0,50.0,Delaware,family,mass-consumer electronics,43.0,119.0,36.0,late,11.0,saving favorite shows to watch as a family
+559.0,male,single,professional,none,28.0,21.0,Idaho,single,web (ebay),35.0,76.0,32.0,early,4.0,programming/interactive features
+560.0,female,married,professional,BA,56.0,69.0,California,family,specialty stores,47.0,88.0,4.0,early,1.0,schedule control
+561.0,female,married,professional,none,30.0,48.0,Hawaii,single,discount,22.0,95.0,8.0,early,1.0,cool gadget
+562.0,male,married,professional,BA,57.0,61.0,Georgia,family,specialty stores,69.0,192.0,12.0,early,1.0,time shifting
+563.0,female,single,none,none,28.0,55.0,Massachusetts,family,discount,15.0,69.0,31.0,early,1.0,time shifting
+564.0,female,married,professional,none,27.0,75.0,Nevada,single,discount,16.0,43.0,43.0,early,2.0,time shifting
+565.0,male,single,professional,none,54.0,64.0,California,single,specialty stores,26.0,107.0,13.0,early,2.0,cool gadget
+566.0,male,married,professional,none,30.0,68.0,Hawaii,family,discount,21.0,56.0,3.0,early,2.0,cool gadget
+567.0,female,married,professional,none,32.0,29.0,Ohio,single,retail,32.0,137.0,20.0,early,3.0,programming/interactive features
+568.0,female,married,professional,BA,58.0,35.0,Maine,family,specialty stores,45.0,183.0,7.0,early,1.0,cool gadget
+569.0,male,married,professional,PhD,48.0,28.0,Hawaii,family,mass-consumer electronics,51.0,132.0,27.0,late,6.0,saving favorite shows to watch as a family
+570.0,female,married,none,none,36.0,42.0,Delaware,family,retail,15.0,30.0,11.0,early,1.0,schedule control
+571.0,male,single,professional,MA,56.0,75.0,Pennsylvania,single,specialty stores,55.0,231.0,2.0,early,1.0,schedule control
+572.0,female,married,professional,none,29.0,80.0,Massachusetts,single,retail,18.0,87.0,5.0,early,2.0,cool gadget
+573.0,female,married,none,none,23.0,44.0,South Carolina,family,retail,18.0,43.0,25.0,early,0.0,schedule control
+574.0,male,married,none,none,27.0,48.0,Connecticut,single,discount,14.0,53.0,41.0,early,2.0,schedule control
+575.0,female,married,professional,none,27.0,78.0,North Carolina,single,discount,10.0,29.0,18.0,early,1.0,time shifting
+576.0,female,married,none,none,53.0,49.0,Colorado,family,mass-consumer electronics,38.0,166.0,14.0,late,5.0,saving favorite shows to watch as a family
+577.0,female,single,professional,MA,31.0,23.0,Kentucky,single,web (ebay),35.0,144.0,41.0,early,4.0,programming/interactive features
+578.0,male,married,none,MA,49.0,65.0,Idaho,family,mass-consumer electronics,40.0,71.0,35.0,late,11.0,saving favorite shows to watch as a family
+579.0,female,married,none,none,31.0,35.0,Tennessee,family,retail,14.0,63.0,37.0,early,1.0,time shifting
+580.0,male,married,professional,MA,54.0,52.0,Hawaii,family,mass-consumer electronics,39.0,194.0,27.0,late,4.0,saving favorite shows to watch as a family
+581.0,female,married,none,none,29.0,31.0,Washington,family,discount,10.0,32.0,17.0,early,2.0,cool gadget
+582.0,male,married,professional,none,31.0,32.0,Washington,single,discount,15.0,69.0,37.0,early,1.0,time shifting
+583.0,female,married,professional,BA,30.0,66.0,New Jersey,family,retail,18.0,62.0,34.0,early,1.0,time shifting
+584.0,male,married,professional,none,54.0,68.0,California,family,mass-consumer electronics,43.0,74.0,31.0,late,4.0,saving favorite shows to watch as a family
+585.0,female,married,none,MA,31.0,62.0,Colorado,single,discount,13.0,25.0,35.0,early,1.0,cool gadget
+586.0,female,single,professional,BA,30.0,45.0,Florida,family,discount,13.0,35.0,32.0,early,1.0,schedule control
+587.0,female,married,professional,MA,52.0,73.0,Arizona,family,mass-consumer electronics,42.0,169.0,19.0,late,10.0,saving favorite shows to watch as a family
+588.0,female,married,professional,BA,54.0,69.0,California,family,specialty stores,60.0,260.0,3.0,early,0.0,schedule control
+589.0,male,married,none,none,33.0,58.0,Oregon,single,retail,15.0,63.0,47.0,early,1.0,cool gadget
+590.0,female,married,professional,MA,51.0,27.0,Illinois,family,mass-consumer electronics,41.0,97.0,28.0,late,12.0,saving favorite shows to watch as a family
+591.0,male,married,none,none,45.0,78.0,Maryland,family,mass-consumer electronics,44.0,141.0,24.0,late,5.0,saving favorite shows to watch as a family
+592.0,female,single,professional,none,31.0,21.0,South Carolina,single,discount,33.0,48.0,12.0,early,4.0,programming/interactive features
+593.0,male,single,none,none,30.0,49.0,Vermont,single,discount,13.0,20.0,36.0,early,1.0,cool gadget
+594.0,male,married,none,none,26.0,69.0,New Jersey,family,discount,18.0,30.0,17.0,early,0.0,schedule control
+595.0,female,single,none,none,30.0,46.0,Florida,single,retail,18.0,68.0,37.0,early,2.0,time shifting
+596.0,male,married,professional,none,27.0,76.0,Georgia,family,discount,14.0,43.0,23.0,early,1.0,time shifting
+597.0,male,married,professional,BA,59.0,70.0,Maryland,family,specialty stores,66.0,122.0,12.0,early,1.0,cool gadget
+598.0,female,single,professional,PhD,50.0,32.0,Louisiana,single,mass-consumer electronics,40.0,122.0,31.0,late,3.0,saving favorite shows to watch as a family
+599.0,female,married,professional,MA,33.0,42.0,Delaware,family,discount,19.0,32.0,26.0,early,2.0,cool gadget
+600.0,female,married,none,none,32.0,67.0,Hawaii,single,retail,16.0,22.0,5.0,early,1.0,cool gadget
+601.0,female,married,professional,none,33.0,67.0,Washington,single,retail,15.0,67.0,8.0,early,0.0,time shifting
+602.0,male,married,professional,BA,29.0,64.0,Florida,family,discount,14.0,47.0,46.0,early,1.0,schedule control
+603.0,female,single,professional,BA,30.0,24.0,Wyoming,single,discount,34.0,161.0,42.0,early,2.0,programming/interactive features
+604.0,male,married,professional,none,33.0,63.0,Tennessee,single,retail,15.0,58.0,6.0,early,1.0,cool gadget
+605.0,female,married,none,none,32.0,38.0,Maryland,family,discount,15.0,51.0,15.0,early,1.0,schedule control
+606.0,female,married,professional,BA,28.0,69.0,Vermont,single,retail,17.0,73.0,34.0,early,0.0,schedule control
+607.0,female,married,none,none,37.0,25.0,Illinois,family,discount,12.0,55.0,36.0,early,1.0,time shifting
+608.0,female,married,none,none,28.0,53.0,New Hampshire,family,retail,17.0,85.0,7.0,early,1.0,cool gadget
+609.0,female,single,professional,BA,33.0,21.0,Arizona,single,web (ebay),32.0,36.0,21.0,early,2.0,programming/interactive features
+610.0,male,married,professional,BA,62.0,80.0,Arizona,family,specialty stores,55.0,247.0,10.0,early,1.0,schedule control
+611.0,female,married,none,none,46.0,66.0,Hawaii,family,mass-consumer electronics,34.0,119.0,31.0,late,2.0,saving favorite shows to watch as a family
+612.0,male,married,professional,MA,48.0,22.0,Vermont,family,specialty stores,49.0,244.0,3.0,early,1.0,cool gadget
+613.0,female,married,professional,none,28.0,37.0,California,family,retail,19.0,61.0,44.0,early,0.0,schedule control
+614.0,male,single,none,BA,28.0,43.0,Connecticut,family,retail,13.0,39.0,39.0,early,1.0,cool gadget
+615.0,male,married,professional,BA,63.0,80.0,Florida,family,specialty stores,77.0,326.0,8.0,early,1.0,schedule control
+616.0,male,married,professional,none,26.0,54.0,Arizona,single,discount,22.0,44.0,5.0,early,1.0,cool gadget
+617.0,female,married,none,none,36.0,53.0,Michigan,family,discount,18.0,55.0,47.0,early,0.0,cool gadget
+618.0,male,married,professional,none,30.0,66.0,Hawaii,family,retail,13.0,60.0,25.0,early,1.0,schedule control
+619.0,female,married,none,none,33.0,54.0,Idaho,family,retail,14.0,47.0,42.0,early,2.0,time shifting
+620.0,female,married,professional,BA,56.0,29.0,Arizona,family,specialty stores,51.0,225.0,15.0,early,0.0,cool gadget
+621.0,male,single,professional,none,34.0,74.0,Idaho,family,retail,18.0,72.0,10.0,early,2.0,schedule control
+622.0,female,single,professional,none,56.0,59.0,North Carolina,single,specialty stores,83.0,281.0,1.0,early,1.0,schedule control
+623.0,male,married,professional,BA,54.0,44.0,Vermont,family,specialty stores,60.0,124.0,7.0,early,1.0,cool gadget
+624.0,male,married,none,none,29.0,52.0,Illinois,family,discount,16.0,60.0,8.0,early,0.0,cool gadget
+625.0,male,married,none,none,27.0,63.0,Arizona,single,discount,15.0,22.0,45.0,early,1.0,cool gadget
+626.0,male,married,none,BA,36.0,48.0,Idaho,family,retail,17.0,61.0,36.0,early,1.0,time shifting
+627.0,female,married,none,none,51.0,34.0,Connecticut,family,mass-consumer electronics,37.0,137.0,21.0,late,3.0,saving favorite shows to watch as a family
+628.0,male,married,professional,none,30.0,39.0,Washington,single,discount,11.0,44.0,22.0,early,2.0,cool gadget
+629.0,female,single,professional,MA,55.0,60.0,Colorado,single,specialty stores,80.0,366.0,1.0,early,2.0,schedule control
+630.0,male,single,professional,none,34.0,28.0,Hawaii,single,discount,17.0,84.0,10.0,early,1.0,cool gadget
+631.0,male,married,none,none,25.0,37.0,Hawaii,single,discount,16.0,66.0,19.0,early,1.0,time shifting
+632.0,female,single,professional,MA,32.0,21.0,California,single,web (ebay),28.0,95.0,31.0,early,4.0,programming/interactive features
+633.0,female,married,professional,none,32.0,36.0,Vermont,single,discount,20.0,95.0,7.0,early,1.0,cool gadget
+634.0,female,married,professional,none,33.0,34.0,Tennessee,family,retail,14.0,48.0,47.0,early,1.0,cool gadget
+635.0,female,married,professional,PhD,46.0,63.0,Connecticut,family,mass-consumer electronics,31.0,37.0,22.0,late,9.0,saving favorite shows to watch as a family
+636.0,female,single,professional,BA,31.0,20.0,Arizona,single,discount,35.0,55.0,38.0,early,2.0,programming/interactive features
+637.0,male,married,professional,none,60.0,79.0,Pennsylvania,family,specialty stores,73.0,326.0,13.0,early,0.0,time shifting
+638.0,male,married,none,BA,32.0,42.0,Michigan,family,retail,21.0,63.0,13.0,early,2.0,time shifting
+639.0,female,single,none,none,31.0,44.0,Nevada,single,discount,15.0,66.0,37.0,early,2.0,schedule control
+640.0,female,married,professional,BA,51.0,63.0,Vermont,family,specialty stores,45.0,87.0,15.0,early,0.0,schedule control
+641.0,female,single,professional,PhD,34.0,24.0,Colorado,single,retail,28.0,92.0,33.0,early,2.0,programming/interactive features
+642.0,male,married,none,none,29.0,79.0,Oregon,family,retail,18.0,65.0,42.0,early,2.0,time shifting
+643.0,male,single,professional,MA,52.0,25.0,Delaware,single,specialty stores,67.0,83.0,6.0,early,2.0,cool gadget
+644.0,male,married,professional,BA,52.0,37.0,Washington,family,specialty stores,64.0,224.0,8.0,early,2.0,cool gadget
+645.0,male,married,professional,none,35.0,42.0,Nevada,family,discount,18.0,46.0,22.0,early,1.0,time shifting
+646.0,male,married,professional,BA,53.0,39.0,Maine,family,mass-consumer electronics,45.0,59.0,40.0,late,4.0,saving favorite shows to watch as a family
+647.0,female,married,professional,MA,46.0,51.0,Colorado,family,mass-consumer electronics,34.0,103.0,16.0,late,9.0,saving favorite shows to watch as a family
+648.0,male,married,professional,PhD,48.0,22.0,Massachusetts,family,specialty stores,43.0,80.0,2.0,early,2.0,cool gadget
+649.0,male,married,none,none,44.0,48.0,New Jersey,family,mass-consumer electronics,45.0,72.0,20.0,late,14.0,saving favorite shows to watch as a family
+650.0,male,married,professional,none,33.0,68.0,Delaware,single,discount,17.0,33.0,12.0,early,0.0,cool gadget
+651.0,male,married,professional,MA,52.0,63.0,California,family,mass-consumer electronics,40.0,67.0,31.0,late,10.0,saving favorite shows to watch as a family
+652.0,male,married,none,none,31.0,48.0,Vermont,family,discount,16.0,30.0,27.0,early,1.0,time shifting
+653.0,female,married,professional,BA,43.0,61.0,Hawaii,family,mass-consumer electronics,59.0,75.0,14.0,late,6.0,saving favorite shows to watch as a family
+654.0,male,married,none,none,26.0,30.0,Illinois,single,retail,15.0,54.0,40.0,early,1.0,schedule control
+655.0,female,married,professional,PhD,28.0,25.0,Texas,single,web (ebay),33.0,73.0,42.0,early,0.0,programming/interactive features
+656.0,male,single,professional,none,32.0,53.0,Florida,family,discount,18.0,58.0,45.0,early,2.0,schedule control
+657.0,male,married,professional,BA,30.0,31.0,Tennessee,single,discount,15.0,58.0,29.0,early,1.0,time shifting
+658.0,female,single,professional,MA,27.0,21.0,New Jersey,single,discount,32.0,98.0,46.0,early,4.0,programming/interactive features
+659.0,female,married,none,none,24.0,59.0,Washington,single,discount,14.0,45.0,2.0,early,1.0,time shifting
+660.0,male,married,professional,none,30.0,54.0,Nevada,family,retail,18.0,52.0,33.0,early,0.0,cool gadget
+661.0,male,married,professional,none,31.0,75.0,Arizona,family,retail,21.0,34.0,39.0,early,1.0,schedule control
+662.0,male,married,none,none,47.0,55.0,Georgia,family,mass-consumer electronics,30.0,91.0,25.0,late,0.0,saving favorite shows to watch as a family
+663.0,male,married,professional,BA,52.0,37.0,Nevada,family,specialty stores,43.0,191.0,5.0,early,1.0,cool gadget
+664.0,female,married,none,BA,32.0,67.0,California,family,discount,16.0,73.0,5.0,early,0.0,time shifting
+665.0,male,married,professional,MA,49.0,58.0,New York,family,mass-consumer electronics,44.0,95.0,23.0,late,8.0,saving favorite shows to watch as a family
+666.0,male,married,professional,MA,48.0,35.0,Vermont,family,mass-consumer electronics,31.0,60.0,24.0,late,11.0,saving favorite shows to watch as a family
+667.0,male,single,none,none,35.0,64.0,Massachusetts,family,discount,16.0,53.0,12.0,early,1.0,schedule control
+668.0,male,married,none,BA,28.0,77.0,Washington,family,retail,15.0,54.0,36.0,early,1.0,cool gadget
+669.0,female,married,none,none,27.0,51.0,Rhode Island,single,discount,11.0,30.0,16.0,early,1.0,cool gadget
+670.0,female,married,none,BA,45.0,46.0,Rhode Island,family,mass-consumer electronics,42.0,80.0,43.0,late,13.0,saving favorite shows to watch as a family
+671.0,male,married,professional,BA,56.0,56.0,Massachusetts,family,specialty stores,52.0,250.0,6.0,early,1.0,time shifting
+672.0,male,married,professional,none,34.0,47.0,Delaware,single,retail,11.0,16.0,27.0,early,0.0,cool gadget
+673.0,male,married,professional,none,26.0,76.0,Hawaii,single,discount,9.0,14.0,4.0,early,2.0,schedule control
+674.0,male,married,professional,BA,39.0,32.0,Washington,family,retail,19.0,32.0,2.0,early,0.0,schedule control
+675.0,male,married,professional,BA,60.0,76.0,Delaware,family,specialty stores,55.0,97.0,12.0,early,2.0,time shifting
+676.0,female,married,professional,PhD,48.0,76.0,Pennsylvania,family,mass-consumer electronics,32.0,113.0,26.0,late,13.0,saving favorite shows to watch as a family
+677.0,male,married,none,none,32.0,34.0,Alaska,family,retail,21.0,71.0,27.0,early,1.0,schedule control
+678.0,male,married,none,none,32.0,36.0,Georgia,family,discount,20.0,27.0,3.0,early,2.0,time shifting
+679.0,male,single,professional,MA,24.0,23.0,Maine,single,retail,31.0,147.0,19.0,early,3.0,programming/interactive features
+680.0,male,married,professional,BA,53.0,31.0,Arizona,family,mass-consumer electronics,51.0,202.0,26.0,late,13.0,saving favorite shows to watch as a family
+681.0,female,married,professional,PhD,56.0,69.0,Maryland,family,specialty stores,23.0,92.0,7.0,early,1.0,schedule control
+682.0,female,married,none,PhD,30.0,34.0,Arizona,family,discount,19.0,26.0,19.0,early,0.0,cool gadget
+683.0,female,married,none,none,30.0,26.0,Pennsylvania,family,discount,19.0,85.0,26.0,early,2.0,schedule control
+684.0,male,married,professional,BA,54.0,45.0,Massachusetts,family,specialty stores,65.0,309.0,10.0,early,0.0,time shifting
+685.0,female,married,none,none,22.0,30.0,Maine,single,discount,14.0,70.0,15.0,early,2.0,cool gadget
+686.0,male,single,none,PhD,45.0,61.0,Utah,single,mass-consumer electronics,38.0,170.0,48.0,late,11.0,saving favorite shows to watch as a family
+687.0,female,married,professional,none,27.0,68.0,Nevada,family,discount,19.0,80.0,32.0,early,0.0,cool gadget
+688.0,female,single,professional,none,26.0,40.0,New Hampshire,family,retail,14.0,44.0,44.0,early,0.0,cool gadget
+689.0,male,married,professional,none,27.0,26.0,Illinois,single,discount,14.0,26.0,21.0,early,2.0,schedule control
+690.0,female,married,none,BA,28.0,53.0,New York,single,discount,19.0,51.0,43.0,early,2.0,time shifting
+691.0,male,single,professional,BA,29.0,27.0,Massachusetts,single,discount,35.0,57.0,10.0,early,0.0,programming/interactive features
+692.0,male,married,none,none,25.0,36.0,Colorado,single,discount,14.0,18.0,20.0,early,2.0,time shifting
+693.0,female,single,professional,MA,45.0,80.0,Kansas,single,mass-consumer electronics,50.0,239.0,39.0,late,3.0,saving favorite shows to watch as a family
+694.0,male,married,none,none,31.0,33.0,Pennsylvania,single,retail,10.0,23.0,4.0,early,1.0,time shifting
+695.0,male,married,professional,none,32.0,80.0,Idaho,family,discount,20.0,46.0,23.0,early,1.0,time shifting
+696.0,female,single,professional,PhD,29.0,26.0,New York,single,discount,32.0,77.0,16.0,early,1.0,programming/interactive features
+697.0,female,married,none,none,30.0,42.0,Nevada,family,discount,15.0,44.0,4.0,early,2.0,time shifting
+698.0,male,married,professional,none,26.0,70.0,South Dakota,family,discount,15.0,55.0,42.0,early,1.0,cool gadget
+699.0,male,married,none,BA,31.0,29.0,Massachusetts,family,discount,17.0,21.0,45.0,early,0.0,time shifting
+700.0,male,married,professional,BA,53.0,41.0,Hawaii,family,specialty stores,81.0,356.0,11.0,early,1.0,schedule control
+701.0,male,married,professional,none,32.0,41.0,Colorado,family,discount,19.0,63.0,16.0,early,1.0,time shifting
+702.0,male,single,professional,PhD,57.0,61.0,Maine,single,specialty stores,43.0,191.0,3.0,early,2.0,cool gadget
+703.0,female,married,none,none,28.0,41.0,Maine,family,retail,22.0,55.0,5.0,early,1.0,time shifting
+704.0,female,married,professional,none,30.0,48.0,Idaho,single,retail,16.0,46.0,36.0,early,0.0,time shifting
+705.0,male,married,professional,BA,55.0,52.0,Vermont,family,specialty stores,64.0,84.0,11.0,early,0.0,cool gadget
+706.0,male,married,none,none,26.0,79.0,Rhode Island,single,retail,19.0,35.0,41.0,early,1.0,schedule control
+707.0,female,single,professional,none,28.0,70.0,Pennsylvania,family,discount,17.0,63.0,35.0,early,1.0,time shifting
+708.0,female,single,professional,none,34.0,20.0,Washington,single,discount,29.0,70.0,36.0,early,6.0,programming/interactive features
+709.0,female,married,professional,none,32.0,30.0,Nevada,single,retail,21.0,97.0,38.0,early,0.0,time shifting
+710.0,female,married,professional,PhD,50.0,72.0,Nevada,family,mass-consumer electronics,42.0,66.0,14.0,late,0.0,saving favorite shows to watch as a family
+711.0,male,married,professional,BA,56.0,58.0,Rhode Island,family,specialty stores,67.0,332.0,11.0,early,1.0,schedule control
+712.0,male,married,professional,none,34.0,69.0,Pennsylvania,single,discount,17.0,55.0,4.0,early,0.0,schedule control
+713.0,male,married,professional,MA,33.0,30.0,Oklahoma,single,discount,36.0,139.0,4.0,early,2.0,programming/interactive features
+714.0,female,married,professional,none,31.0,35.0,New Hampshire,family,retail,13.0,65.0,23.0,early,0.0,schedule control
+715.0,female,married,professional,none,29.0,25.0,Rhode Island,single,discount,18.0,41.0,25.0,early,1.0,schedule control
+716.0,female,married,none,none,31.0,69.0,Connecticut,family,discount,10.0,28.0,45.0,early,0.0,schedule control
+717.0,male,married,none,none,30.0,44.0,New Jersey,family,retail,16.0,47.0,21.0,early,1.0,schedule control
+718.0,female,single,professional,none,33.0,27.0,Montana,single,web (ebay),34.0,139.0,19.0,early,3.0,programming/interactive features
+719.0,male,married,none,none,26.0,74.0,Idaho,single,retail,27.0,116.0,33.0,early,2.0,cool gadget
+720.0,female,single,none,BA,30.0,37.0,Delaware,single,retail,17.0,26.0,27.0,early,0.0,schedule control
+721.0,female,married,none,none,28.0,55.0,Georgia,family,discount,16.0,29.0,47.0,early,1.0,time shifting
+722.0,female,married,professional,none,41.0,80.0,Delaware,family,mass-consumer electronics,30.0,76.0,37.0,late,11.0,saving favorite shows to watch as a family
+723.0,female,married,none,none,35.0,32.0,Delaware,family,retail,17.0,23.0,5.0,early,1.0,time shifting
+724.0,male,married,none,PhD,41.0,32.0,New Jersey,family,mass-consumer electronics,41.0,129.0,25.0,late,2.0,saving favorite shows to watch as a family
+725.0,female,married,none,none,30.0,58.0,Massachusetts,single,retail,20.0,49.0,29.0,early,2.0,schedule control
+726.0,male,single,none,none,31.0,60.0,Hawaii,family,retail,13.0,24.0,22.0,early,0.0,schedule control
+727.0,male,married,professional,none,31.0,76.0,Vermont,single,retail,19.0,37.0,46.0,early,0.0,cool gadget
+728.0,male,married,professional,none,35.0,44.0,Hawaii,single,discount,15.0,70.0,42.0,early,1.0,schedule control
+729.0,female,single,professional,none,29.0,26.0,Wisconsin,single,discount,32.0,120.0,26.0,early,2.0,programming/interactive features
+730.0,female,married,professional,BA,37.0,79.0,New Jersey,single,retail,15.0,44.0,2.0,early,1.0,cool gadget
+731.0,female,married,none,BA,28.0,67.0,Delaware,family,discount,23.0,108.0,24.0,early,1.0,cool gadget
+732.0,male,married,professional,PhD,52.0,36.0,Connecticut,family,specialty stores,61.0,92.0,4.0,early,0.0,time shifting
+733.0,female,married,professional,BA,49.0,44.0,Massachusetts,family,mass-consumer electronics,48.0,193.0,37.0,late,1.0,saving favorite shows to watch as a family
+734.0,male,married,professional,MA,49.0,67.0,Nevada,family,mass-consumer electronics,37.0,147.0,47.0,late,0.0,saving favorite shows to watch as a family
+735.0,female,married,professional,MA,49.0,28.0,Hawaii,family,mass-consumer electronics,46.0,152.0,40.0,late,4.0,saving favorite shows to watch as a family
+736.0,male,married,none,BA,36.0,40.0,Maryland,single,retail,17.0,31.0,47.0,early,1.0,time shifting
+737.0,female,single,professional,MA,30.0,28.0,Utah,single,retail,34.0,117.0,5.0,early,3.0,programming/interactive features
+738.0,female,single,none,none,25.0,52.0,Illinois,single,retail,17.0,39.0,41.0,early,0.0,time shifting
+739.0,female,married,none,PhD,47.0,42.0,Illinois,family,mass-consumer electronics,44.0,72.0,22.0,late,6.0,saving favorite shows to watch as a family
+740.0,female,married,professional,BA,58.0,69.0,New Hampshire,family,specialty stores,31.0,60.0,4.0,early,0.0,schedule control
+741.0,male,married,professional,PhD,53.0,72.0,Pennsylvania,family,mass-consumer electronics,36.0,166.0,38.0,late,4.0,saving favorite shows to watch as a family
+742.0,female,single,none,none,30.0,28.0,Colorado,family,discount,7.0,10.0,9.0,early,1.0,cool gadget
+743.0,male,married,professional,PhD,56.0,59.0,New Jersey,family,specialty stores,72.0,148.0,7.0,early,1.0,time shifting
+744.0,male,single,professional,PhD,27.0,18.0,Massachusetts,single,discount,35.0,46.0,17.0,early,5.0,programming/interactive features
+745.0,female,married,professional,none,46.0,40.0,California,family,mass-consumer electronics,36.0,102.0,32.0,late,5.0,saving favorite shows to watch as a family
+746.0,male,married,professional,BA,31.0,21.0,West Virginia,single,discount,33.0,39.0,29.0,early,2.0,programming/interactive features
+747.0,male,married,professional,none,53.0,33.0,Arizona,family,mass-consumer electronics,49.0,226.0,31.0,late,3.0,saving favorite shows to watch as a family
+748.0,male,married,professional,PhD,47.0,22.0,Massachusetts,family,specialty stores,42.0,79.0,2.0,early,2.0,time shifting
+749.0,female,married,professional,none,48.0,67.0,Hawaii,family,mass-consumer electronics,48.0,71.0,36.0,late,3.0,saving favorite shows to watch as a family
+750.0,male,married,none,BA,35.0,45.0,Tennessee,single,discount,18.0,42.0,25.0,early,0.0,cool gadget
+751.0,female,married,professional,BA,22.0,51.0,New Hampshire,family,retail,20.0,58.0,39.0,early,1.0,cool gadget
+752.0,male,married,professional,PhD,51.0,62.0,Hawaii,family,mass-consumer electronics,35.0,53.0,43.0,late,8.0,saving favorite shows to watch as a family
+753.0,female,married,professional,none,30.0,25.0,Illinois,family,retail,12.0,60.0,5.0,early,2.0,time shifting
+754.0,female,married,professional,none,26.0,29.0,Nevada,single,retail,17.0,41.0,22.0,early,1.0,cool gadget
+755.0,male,married,professional,BA,51.0,56.0,California,family,mass-consumer electronics,41.0,93.0,40.0,late,5.0,saving favorite shows to watch as a family
+756.0,female,married,professional,PhD,44.0,60.0,Hawaii,family,mass-consumer electronics,32.0,43.0,41.0,late,6.0,saving favorite shows to watch as a family
+757.0,female,married,professional,none,31.0,23.0,Washington,family,discount,16.0,37.0,45.0,early,0.0,cool gadget
+758.0,female,married,none,PhD,31.0,36.0,Indiana,family,discount,15.0,20.0,40.0,early,2.0,cool gadget
+759.0,male,married,none,PhD,50.0,49.0,Maine,family,mass-consumer electronics,54.0,166.0,27.0,late,1.0,saving favorite shows to watch as a family
+760.0,male,married,professional,BA,28.0,27.0,Hawaii,family,discount,19.0,78.0,10.0,early,1.0,time shifting
+761.0,male,single,professional,BA,30.0,30.0,Pennsylvania,single,retail,31.0,111.0,44.0,early,4.0,programming/interactive features
+762.0,male,single,professional,PhD,28.0,20.0,North Carolina,single,retail,35.0,51.0,43.0,early,0.0,programming/interactive features
+763.0,female,married,none,PhD,45.0,51.0,Washington,family,mass-consumer electronics,55.0,78.0,37.0,late,6.0,saving favorite shows to watch as a family
+764.0,female,married,none,BA,48.0,55.0,Arizona,family,mass-consumer electronics,35.0,145.0,13.0,late,4.0,saving favorite shows to watch as a family
+765.0,male,married,none,BA,28.0,65.0,Hawaii,single,discount,17.0,79.0,48.0,early,1.0,schedule control
+766.0,male,married,none,none,25.0,75.0,Pennsylvania,single,retail,14.0,45.0,20.0,early,2.0,schedule control
+767.0,female,married,professional,none,32.0,28.0,Washington,single,discount,16.0,25.0,41.0,early,1.0,cool gadget
+768.0,male,married,none,none,25.0,40.0,Georgia,single,retail,24.0,104.0,8.0,early,2.0,cool gadget
+769.0,female,married,none,MA,45.0,36.0,Massachusetts,family,mass-consumer electronics,52.0,126.0,24.0,late,14.0,saving favorite shows to watch as a family
+770.0,female,married,professional,BA,48.0,39.0,Nevada,family,mass-consumer electronics,36.0,81.0,41.0,late,0.0,saving favorite shows to watch as a family
+771.0,male,single,professional,none,33.0,60.0,Pennsylvania,family,discount,10.0,41.0,5.0,early,0.0,schedule control
+772.0,female,married,professional,none,29.0,26.0,California,family,retail,18.0,21.0,27.0,early,1.0,schedule control
+773.0,female,single,professional,BA,54.0,51.0,Missouri,single,specialty stores,54.0,70.0,15.0,early,0.0,time shifting
+774.0,female,married,none,none,34.0,33.0,Maine,family,retail,19.0,71.0,44.0,early,0.0,time shifting
+775.0,male,married,professional,BA,47.0,22.0,Idaho,family,specialty stores,62.0,215.0,9.0,early,1.0,cool gadget
+776.0,male,married,professional,BA,56.0,54.0,Vermont,family,specialty stores,60.0,190.0,9.0,early,0.0,time shifting
+777.0,female,single,none,none,34.0,65.0,Connecticut,family,retail,13.0,52.0,17.0,early,0.0,time shifting
+778.0,male,single,professional,none,49.0,37.0,Utah,single,mass-consumer electronics,37.0,143.0,20.0,late,2.0,saving favorite shows to watch as a family
+779.0,male,married,none,MA,30.0,59.0,Georgia,family,retail,19.0,79.0,25.0,early,1.0,schedule control
+780.0,male,married,none,PhD,48.0,65.0,Arizona,family,mass-consumer electronics,52.0,116.0,22.0,late,3.0,saving favorite shows to watch as a family
+781.0,male,single,professional,none,35.0,40.0,Florida,family,retail,21.0,80.0,12.0,early,1.0,schedule control
+782.0,male,married,none,PhD,44.0,71.0,Nevada,family,mass-consumer electronics,36.0,118.0,43.0,late,5.0,saving favorite shows to watch as a family
+783.0,female,married,professional,none,30.0,80.0,Tennessee,single,retail,20.0,53.0,19.0,early,2.0,schedule control
+784.0,male,married,professional,BA,57.0,61.0,Delaware,family,specialty stores,60.0,81.0,13.0,early,2.0,schedule control
+785.0,female,single,professional,PhD,24.0,20.0,Alaska,single,discount,31.0,129.0,7.0,early,4.0,programming/interactive features
+786.0,male,married,professional,MA,50.0,26.0,Georgia,family,specialty stores,49.0,119.0,15.0,early,0.0,cool gadget
+787.0,female,married,professional,none,56.0,38.0,Massachusetts,family,specialty stores,46.0,160.0,9.0,early,1.0,time shifting
+788.0,female,married,professional,MA,30.0,52.0,Pennsylvania,single,retail,16.0,64.0,4.0,early,2.0,time shifting
+789.0,male,married,none,none,27.0,37.0,Rhode Island,single,discount,21.0,32.0,1.0,early,1.0,time shifting
+790.0,male,single,professional,MA,26.0,26.0,Indiana,single,web (ebay),37.0,60.0,5.0,early,4.0,programming/interactive features
+791.0,female,single,professional,MA,56.0,57.0,Oregon,single,specialty stores,27.0,88.0,1.0,early,2.0,schedule control
+792.0,male,married,professional,none,30.0,70.0,Maine,single,retail,18.0,54.0,41.0,early,2.0,cool gadget
+793.0,female,married,professional,BA,53.0,40.0,New York,family,mass-consumer electronics,46.0,211.0,13.0,late,7.0,saving favorite shows to watch as a family
+794.0,male,married,professional,PhD,60.0,75.0,Tennessee,family,specialty stores,45.0,190.0,9.0,early,1.0,schedule control
+795.0,female,single,professional,PhD,32.0,20.0,Virginia,single,retail,31.0,123.0,21.0,early,2.0,programming/interactive features
+796.0,female,married,none,none,31.0,51.0,Florida,family,retail,11.0,15.0,10.0,early,2.0,cool gadget
+797.0,female,single,professional,none,26.0,39.0,North Dakota,single,discount,18.0,25.0,25.0,early,1.0,time shifting
+798.0,male,single,professional,BA,55.0,72.0,California,single,specialty stores,59.0,86.0,15.0,early,2.0,schedule control
+799.0,male,married,none,none,29.0,55.0,Connecticut,single,discount,20.0,85.0,15.0,early,1.0,schedule control
+800.0,male,single,professional,PhD,35.0,25.0,Washington,single,web (ebay),35.0,168.0,41.0,early,6.0,programming/interactive features
+801.0,male,married,professional,none,52.0,30.0,California,family,specialty stores,43.0,162.0,2.0,early,1.0,cool gadget
+802.0,male,single,professional,PhD,31.0,22.0,Missouri,single,retail,34.0,55.0,9.0,early,4.0,programming/interactive features
+803.0,male,married,professional,PhD,49.0,58.0,Rhode Island,family,mass-consumer electronics,39.0,153.0,32.0,late,2.0,saving favorite shows to watch as a family
+804.0,male,married,none,none,28.0,64.0,California,single,retail,16.0,25.0,6.0,early,1.0,schedule control
+805.0,female,married,professional,BA,32.0,46.0,Maine,family,retail,19.0,30.0,35.0,early,1.0,cool gadget
+806.0,male,single,professional,MA,30.0,21.0,Indiana,single,retail,34.0,123.0,5.0,early,4.0,programming/interactive features
+807.0,female,single,professional,none,27.0,23.0,Delaware,single,retail,31.0,74.0,41.0,early,0.0,programming/interactive features
+808.0,male,single,professional,BA,52.0,50.0,Pennsylvania,single,specialty stores,64.0,234.0,3.0,early,1.0,cool gadget
+809.0,male,married,none,BA,30.0,66.0,Maryland,family,discount,13.0,53.0,23.0,early,1.0,cool gadget
+810.0,female,single,professional,PhD,28.0,20.0,Maine,single,web (ebay),33.0,112.0,10.0,early,0.0,programming/interactive features
+811.0,male,married,professional,none,28.0,80.0,Washington,family,retail,15.0,60.0,9.0,early,0.0,time shifting
+812.0,male,married,professional,PhD,46.0,56.0,Georgia,family,mass-consumer electronics,44.0,89.0,33.0,late,4.0,saving favorite shows to watch as a family
+813.0,male,married,none,PhD,45.0,32.0,Idaho,family,mass-consumer electronics,40.0,159.0,30.0,late,12.0,saving favorite shows to watch as a family
+814.0,male,married,professional,PhD,27.0,23.0,South Dakota,single,retail,34.0,167.0,24.0,early,4.0,programming/interactive features
+815.0,male,married,professional,BA,56.0,53.0,Washington,family,specialty stores,48.0,216.0,4.0,early,1.0,time shifting
+816.0,female,married,none,none,27.0,76.0,Arizona,single,discount,25.0,36.0,4.0,early,2.0,time shifting
+817.0,male,married,professional,PhD,26.0,60.0,Colorado,single,retail,27.0,69.0,39.0,early,1.0,time shifting
+818.0,male,married,none,none,31.0,64.0,Nevada,family,retail,15.0,39.0,48.0,early,2.0,time shifting
+819.0,male,married,none,none,30.0,58.0,Delaware,family,retail,21.0,80.0,46.0,early,2.0,cool gadget
+820.0,male,married,professional,none,32.0,64.0,Alaska,family,retail,16.0,55.0,23.0,early,1.0,cool gadget
+821.0,male,married,none,none,31.0,77.0,Vermont,family,retail,21.0,88.0,48.0,early,2.0,time shifting
+822.0,male,single,none,MA,34.0,62.0,Maine,family,discount,17.0,44.0,2.0,early,1.0,cool gadget
+823.0,male,single,none,none,30.0,75.0,Washington,family,retail,12.0,23.0,4.0,early,2.0,time shifting
+824.0,male,single,professional,none,26.0,41.0,Connecticut,family,discount,20.0,29.0,33.0,early,2.0,schedule control
+825.0,male,married,professional,PhD,48.0,31.0,Florida,family,mass-consumer electronics,39.0,161.0,28.0,late,2.0,saving favorite shows to watch as a family
+826.0,female,married,professional,none,30.0,29.0,Connecticut,family,discount,19.0,37.0,33.0,early,0.0,cool gadget
+827.0,male,married,professional,MA,63.0,80.0,Connecticut,family,specialty stores,65.0,170.0,1.0,early,1.0,cool gadget
+828.0,male,married,professional,MA,47.0,39.0,Maine,family,mass-consumer electronics,36.0,118.0,47.0,late,9.0,saving favorite shows to watch as a family
+829.0,male,married,none,MA,52.0,43.0,California,family,mass-consumer electronics,48.0,96.0,18.0,late,10.0,saving favorite shows to watch as a family
+830.0,female,married,professional,PhD,46.0,31.0,Florida,family,mass-consumer electronics,48.0,173.0,12.0,late,3.0,saving favorite shows to watch as a family
+831.0,male,married,professional,PhD,51.0,77.0,Maine,family,mass-consumer electronics,39.0,117.0,21.0,late,1.0,saving favorite shows to watch as a family
+832.0,male,married,professional,BA,55.0,51.0,Washington,family,specialty stores,70.0,119.0,13.0,early,0.0,cool gadget
+833.0,male,single,professional,BA,27.0,24.0,Utah,single,retail,36.0,150.0,4.0,early,2.0,programming/interactive features
+834.0,female,single,professional,BA,29.0,27.0,Georgia,single,web (ebay),35.0,53.0,26.0,early,5.0,programming/interactive features
+835.0,male,single,professional,PhD,54.0,47.0,Georgia,single,specialty stores,46.0,104.0,15.0,early,1.0,cool gadget
+836.0,female,single,professional,BA,28.0,69.0,Connecticut,family,retail,19.0,39.0,19.0,early,1.0,schedule control
+837.0,male,single,professional,BA,50.0,76.0,Maryland,single,specialty stores,57.0,181.0,12.0,early,1.0,cool gadget
+838.0,male,married,professional,none,29.0,36.0,Idaho,family,discount,21.0,31.0,12.0,early,2.0,time shifting
+839.0,male,married,professional,BA,58.0,63.0,New York,family,specialty stores,62.0,167.0,9.0,early,1.0,time shifting
+840.0,female,married,professional,none,30.0,58.0,New Jersey,single,discount,17.0,26.0,45.0,early,2.0,schedule control
+841.0,male,single,professional,none,30.0,52.0,New York,single,retail,18.0,28.0,6.0,early,1.0,time shifting
+842.0,female,single,none,none,32.0,51.0,New York,single,retail,16.0,67.0,25.0,early,1.0,time shifting
+843.0,female,married,none,BA,27.0,72.0,Pennsylvania,single,retail,12.0,27.0,1.0,early,2.0,schedule control
+844.0,male,married,professional,none,30.0,75.0,Idaho,family,retail,13.0,45.0,36.0,early,2.0,cool gadget
+845.0,female,single,professional,PhD,45.0,43.0,Utah,single,mass-consumer electronics,38.0,185.0,35.0,late,13.0,saving favorite shows to watch as a family
+846.0,male,married,professional,MA,31.0,18.0,Michigan,single,web (ebay),37.0,104.0,48.0,early,0.0,programming/interactive features
+847.0,male,married,none,MA,49.0,49.0,Tennessee,family,mass-consumer electronics,47.0,180.0,18.0,late,7.0,saving favorite shows to watch as a family
+848.0,male,married,none,none,31.0,39.0,New York,single,discount,19.0,78.0,33.0,early,0.0,cool gadget
+849.0,male,married,professional,BA,54.0,44.0,New Jersey,family,specialty stores,62.0,173.0,11.0,early,1.0,cool gadget
+850.0,female,married,professional,none,32.0,28.0,Oregon,family,retail,18.0,66.0,17.0,early,1.0,schedule control
+851.0,male,married,professional,MA,42.0,53.0,Rhode Island,family,mass-consumer electronics,43.0,66.0,42.0,late,3.0,saving favorite shows to watch as a family
+852.0,male,married,none,PhD,47.0,67.0,Illinois,family,mass-consumer electronics,40.0,190.0,30.0,late,14.0,saving favorite shows to watch as a family
+853.0,male,married,none,none,24.0,72.0,West Virginia,single,retail,14.0,26.0,41.0,early,0.0,time shifting
+854.0,male,married,none,none,35.0,54.0,Maine,single,discount,15.0,33.0,21.0,early,2.0,schedule control
+855.0,male,married,professional,BA,32.0,38.0,Maryland,single,discount,16.0,68.0,32.0,early,1.0,schedule control
+856.0,female,married,professional,none,28.0,76.0,New Hampshire,single,retail,14.0,43.0,41.0,early,0.0,schedule control
+857.0,male,married,none,none,31.0,34.0,Pennsylvania,single,discount,18.0,74.0,45.0,early,2.0,schedule control
+858.0,female,single,professional,MA,32.0,23.0,Kansas,single,retail,33.0,88.0,23.0,early,0.0,programming/interactive features
+859.0,male,married,professional,MA,47.0,22.0,Washington,family,specialty stores,35.0,76.0,12.0,early,2.0,cool gadget
+860.0,male,married,none,none,29.0,54.0,Maryland,single,discount,15.0,19.0,30.0,early,1.0,schedule control
+861.0,male,married,professional,BA,26.0,54.0,Maine,family,retail,13.0,49.0,10.0,early,1.0,time shifting
+862.0,female,married,none,BA,42.0,48.0,Arizona,family,mass-consumer electronics,45.0,125.0,41.0,late,11.0,saving favorite shows to watch as a family
+863.0,female,married,professional,BA,47.0,74.0,Arizona,family,mass-consumer electronics,39.0,112.0,46.0,late,10.0,saving favorite shows to watch as a family
+864.0,female,married,none,none,26.0,24.0,Massachusetts,single,discount,15.0,53.0,25.0,early,1.0,schedule control
+865.0,female,married,professional,none,31.0,47.0,Massachusetts,single,discount,16.0,22.0,26.0,early,1.0,cool gadget
+866.0,male,single,professional,none,29.0,23.0,Vermont,single,discount,32.0,75.0,47.0,early,2.0,programming/interactive features
+867.0,male,single,professional,BA,52.0,68.0,New Hampshire,single,specialty stores,84.0,346.0,1.0,early,2.0,time shifting
+868.0,male,married,professional,BA,51.0,30.0,New Jersey,family,specialty stores,54.0,207.0,3.0,early,1.0,schedule control
+869.0,male,single,none,none,33.0,29.0,California,family,discount,20.0,32.0,46.0,early,1.0,time shifting
+870.0,female,married,professional,none,28.0,39.0,Florida,family,retail,17.0,28.0,5.0,early,1.0,schedule control
+871.0,female,married,none,BA,45.0,32.0,Connecticut,family,mass-consumer electronics,43.0,63.0,19.0,late,12.0,saving favorite shows to watch as a family
+872.0,female,married,professional,BA,49.0,32.0,Maryland,family,mass-consumer electronics,28.0,32.0,35.0,late,8.0,saving favorite shows to watch as a family
+873.0,male,married,professional,BA,47.0,33.0,Vermont,family,mass-consumer electronics,47.0,130.0,29.0,late,13.0,saving favorite shows to watch as a family
+874.0,male,single,professional,PhD,26.0,23.0,Florida,single,retail,35.0,128.0,36.0,early,1.0,programming/interactive features
+875.0,male,single,professional,none,30.0,27.0,Vermont,single,discount,35.0,138.0,9.0,early,1.0,programming/interactive features
+876.0,female,married,none,none,30.0,31.0,New Jersey,family,retail,17.0,54.0,31.0,early,1.0,cool gadget
+877.0,female,single,none,BA,45.0,51.0,West Virginia,single,mass-consumer electronics,41.0,63.0,37.0,late,4.0,saving favorite shows to watch as a family
+878.0,female,married,none,none,33.0,33.0,North Dakota,single,retail,14.0,50.0,15.0,early,0.0,time shifting
+879.0,female,married,professional,MA,51.0,68.0,Maryland,family,mass-consumer electronics,35.0,56.0,40.0,late,3.0,saving favorite shows to watch as a family
+880.0,female,married,professional,BA,50.0,31.0,Hawaii,family,specialty stores,52.0,85.0,3.0,early,0.0,schedule control
+881.0,male,married,none,MA,49.0,55.0,Maine,family,mass-consumer electronics,44.0,66.0,46.0,late,9.0,saving favorite shows to watch as a family
+882.0,male,single,professional,MA,26.0,30.0,Michigan,single,web (ebay),36.0,60.0,42.0,early,4.0,programming/interactive features
+883.0,male,married,none,none,34.0,73.0,Arizona,single,discount,15.0,27.0,19.0,early,2.0,schedule control
+884.0,male,married,professional,BA,61.0,80.0,Vermont,family,specialty stores,58.0,109.0,3.0,early,1.0,time shifting
+885.0,male,single,professional,BA,52.0,45.0,Pennsylvania,single,specialty stores,62.0,145.0,15.0,early,2.0,time shifting
+886.0,female,married,professional,PhD,47.0,67.0,Georgia,family,mass-consumer electronics,43.0,101.0,14.0,late,2.0,saving favorite shows to watch as a family
+887.0,male,single,none,none,37.0,35.0,Missouri,single,retail,18.0,36.0,34.0,early,1.0,schedule control
+888.0,male,single,professional,none,26.0,19.0,Ohio,single,web (ebay),33.0,69.0,33.0,early,4.0,programming/interactive features
+889.0,male,married,professional,BA,58.0,67.0,Vermont,family,specialty stores,85.0,390.0,3.0,early,1.0,time shifting
+890.0,female,single,professional,BA,33.0,23.0,Maryland,single,retail,36.0,139.0,14.0,early,5.0,programming/interactive features
+891.0,female,married,none,none,32.0,76.0,Nevada,family,discount,15.0,50.0,45.0,early,2.0,time shifting
+892.0,female,married,none,PhD,45.0,33.0,Maryland,family,mass-consumer electronics,50.0,91.0,25.0,late,2.0,saving favorite shows to watch as a family
+893.0,male,single,professional,BA,27.0,25.0,Washington,single,web (ebay),36.0,70.0,11.0,early,6.0,programming/interactive features
+894.0,male,married,professional,none,33.0,44.0,Nevada,family,retail,14.0,20.0,35.0,early,2.0,schedule control
+895.0,male,married,none,none,46.0,52.0,Nevada,family,mass-consumer electronics,42.0,196.0,20.0,late,11.0,saving favorite shows to watch as a family
+896.0,male,married,none,none,48.0,48.0,Florida,family,mass-consumer electronics,36.0,139.0,15.0,late,1.0,saving favorite shows to watch as a family
+897.0,female,single,professional,none,31.0,57.0,Connecticut,single,retail,17.0,56.0,47.0,early,1.0,time shifting
+898.0,female,married,none,BA,31.0,55.0,Maryland,single,retail,19.0,45.0,31.0,early,0.0,schedule control
+899.0,female,married,professional,MA,54.0,61.0,Delaware,family,specialty stores,57.0,100.0,8.0,early,1.0,schedule control
+900.0,male,single,professional,BA,52.0,55.0,Massachusetts,single,specialty stores,47.0,166.0,15.0,early,1.0,schedule control
+901.0,male,married,professional,none,32.0,30.0,Idaho,single,discount,22.0,109.0,25.0,early,2.0,schedule control
+902.0,female,single,professional,none,27.0,78.0,Utah,single,discount,18.0,32.0,31.0,early,2.0,cool gadget
+903.0,female,single,professional,BA,59.0,50.0,Alabama,single,specialty stores,80.0,169.0,13.0,early,2.0,cool gadget
+904.0,male,married,professional,none,27.0,63.0,New York,single,retail,11.0,30.0,30.0,early,1.0,time shifting
+905.0,male,married,professional,BA,52.0,36.0,Arizona,family,specialty stores,69.0,96.0,10.0,early,1.0,time shifting
+906.0,male,single,professional,none,32.0,26.0,Oklahoma,single,retail,29.0,110.0,22.0,early,4.0,programming/interactive features
+907.0,male,single,none,none,27.0,46.0,Rhode Island,family,retail,14.0,38.0,2.0,early,0.0,cool gadget
+908.0,female,single,professional,none,34.0,58.0,New Jersey,family,retail,19.0,94.0,18.0,early,0.0,schedule control
+909.0,male,single,professional,PhD,28.0,25.0,Wyoming,single,discount,32.0,86.0,27.0,early,2.0,programming/interactive features
+910.0,female,married,none,none,26.0,48.0,Georgia,family,retail,17.0,60.0,11.0,early,0.0,cool gadget
+911.0,male,married,none,none,28.0,61.0,Illinois,single,retail,17.0,29.0,45.0,early,0.0,time shifting
+912.0,female,single,professional,MA,29.0,28.0,West Virginia,single,web (ebay),34.0,88.0,46.0,early,6.0,programming/interactive features
+913.0,male,married,none,BA,46.0,40.0,Rhode Island,family,mass-consumer electronics,44.0,77.0,18.0,late,10.0,saving favorite shows to watch as a family
+914.0,female,married,none,PhD,47.0,53.0,Arizona,family,mass-consumer electronics,42.0,171.0,25.0,late,5.0,saving favorite shows to watch as a family
+915.0,female,married,none,none,33.0,64.0,New York,single,retail,19.0,86.0,10.0,early,1.0,schedule control
+916.0,female,married,professional,MA,51.0,28.0,Colorado,family,mass-consumer electronics,51.0,126.0,46.0,late,4.0,saving favorite shows to watch as a family
+917.0,female,married,professional,none,30.0,75.0,New Hampshire,family,discount,15.0,57.0,21.0,early,1.0,schedule control
+918.0,female,single,professional,MA,32.0,22.0,West Virginia,single,discount,33.0,75.0,20.0,early,5.0,programming/interactive features
+919.0,male,married,professional,none,31.0,33.0,Vermont,family,discount,20.0,64.0,32.0,early,1.0,time shifting
+920.0,female,married,none,none,32.0,65.0,New Jersey,single,discount,19.0,83.0,5.0,early,1.0,time shifting
+921.0,male,married,none,none,28.0,76.0,Idaho,single,discount,20.0,69.0,26.0,early,2.0,cool gadget
+922.0,male,single,professional,MA,27.0,20.0,Nevada,single,web (ebay),32.0,78.0,9.0,early,1.0,programming/interactive features
+923.0,male,married,professional,none,640.0,80.0,Connecticut,family,specialty stores,55.0,125.0,2.0,early,2.0,cool gadget
+924.0,male,married,professional,BA,44.0,36.0,Georgia,family,mass-consumer electronics,47.0,135.0,34.0,late,5.0,saving favorite shows to watch as a family
+925.0,male,married,none,none,27.0,25.0,Maine,single,retail,19.0,53.0,12.0,early,0.0,time shifting
+926.0,female,married,none,none,26.0,35.0,Connecticut,single,discount,12.0,31.0,17.0,early,1.0,time shifting
+927.0,female,single,professional,BA,29.0,26.0,Tennessee,single,web (ebay),36.0,118.0,33.0,early,6.0,programming/interactive features
+928.0,male,married,none,none,28.0,30.0,Rhode Island,family,retail,17.0,68.0,36.0,early,2.0,cool gadget
+929.0,female,married,professional,PhD,53.0,31.0,Maine,family,specialty stores,60.0,166.0,2.0,early,2.0,time shifting
+930.0,male,married,professional,none,33.0,60.0,Illinois,family,discount,19.0,53.0,6.0,early,1.0,cool gadget
+931.0,female,married,professional,none,35.0,78.0,Arizona,single,retail,18.0,29.0,19.0,early,2.0,time shifting
+932.0,female,single,professional,none,30.0,26.0,Utah,single,web (ebay),38.0,46.0,38.0,early,5.0,programming/interactive features
+933.0,male,married,none,PhD,51.0,70.0,Hawaii,family,mass-consumer electronics,40.0,90.0,17.0,late,1.0,saving favorite shows to watch as a family
+934.0,female,married,professional,none,29.0,76.0,Tennessee,single,discount,22.0,52.0,8.0,early,1.0,time shifting
+935.0,male,married,professional,none,30.0,59.0,Idaho,single,discount,11.0,41.0,15.0,early,0.0,schedule control
+936.0,male,married,professional,BA,50.0,56.0,Washington,family,mass-consumer electronics,45.0,218.0,45.0,late,4.0,saving favorite shows to watch as a family
+937.0,female,married,none,none,35.0,26.0,Massachusetts,family,discount,18.0,86.0,45.0,early,0.0,time shifting
+938.0,male,married,none,none,33.0,25.0,Pennsylvania,single,retail,21.0,61.0,47.0,early,0.0,time shifting
+939.0,female,married,professional,BA,30.0,67.0,Connecticut,family,discount,15.0,31.0,15.0,early,1.0,schedule control
+940.0,male,married,none,none,36.0,55.0,Colorado,family,retail,18.0,74.0,21.0,early,0.0,schedule control
+941.0,female,single,none,BA,33.0,38.0,Iowa,family,retail,20.0,82.0,19.0,early,0.0,time shifting
+942.0,female,married,professional,MA,55.0,37.0,Illinois,family,specialty stores,77.0,308.0,14.0,early,1.0,schedule control
+943.0,male,married,none,PhD,48.0,72.0,Delaware,family,mass-consumer electronics,37.0,149.0,23.0,late,7.0,saving favorite shows to watch as a family
+944.0,male,married,none,none,28.0,52.0,Nevada,family,discount,20.0,31.0,23.0,early,2.0,time shifting
+945.0,female,married,professional,none,32.0,75.0,Arizona,single,discount,16.0,61.0,35.0,early,0.0,schedule control
+946.0,female,single,professional,MA,35.0,29.0,Florida,single,retail,29.0,85.0,19.0,early,4.0,programming/interactive features
+947.0,male,married,none,BA,32.0,48.0,Hawaii,single,retail,16.0,31.0,26.0,early,0.0,time shifting
+948.0,male,married,professional,none,32.0,59.0,New Hampshire,family,discount,20.0,30.0,34.0,early,0.0,time shifting
+949.0,male,married,none,none,24.0,58.0,Indiana,family,retail,17.0,74.0,13.0,early,1.0,cool gadget
+950.0,male,single,none,none,48.0,40.0,South Dakota,single,mass-consumer electronics,45.0,81.0,33.0,late,7.0,saving favorite shows to watch as a family
+951.0,male,single,professional,PhD,34.0,29.0,Kansas,single,discount,32.0,56.0,39.0,early,2.0,programming/interactive features
+952.0,male,married,professional,none,31.0,71.0,Pennsylvania,family,discount,15.0,56.0,23.0,early,2.0,time shifting
+953.0,female,married,professional,MA,29.0,47.0,Rhode Island,single,discount,21.0,97.0,30.0,early,2.0,time shifting
+954.0,female,married,professional,none,34.0,79.0,Illinois,single,discount,20.0,63.0,31.0,early,2.0,schedule control
+955.0,female,married,professional,BA,48.0,38.0,Idaho,family,mass-consumer electronics,40.0,154.0,40.0,late,4.0,saving favorite shows to watch as a family
+956.0,male,single,professional,BA,29.0,27.0,New Hampshire,single,web (ebay),36.0,62.0,39.0,early,1.0,programming/interactive features
+957.0,male,married,none,none,36.0,43.0,Idaho,family,discount,21.0,102.0,13.0,early,0.0,schedule control
+958.0,male,married,none,none,26.0,70.0,Idaho,single,discount,19.0,61.0,10.0,early,2.0,schedule control
+959.0,male,single,professional,none,54.0,52.0,Delaware,single,specialty stores,69.0,259.0,2.0,early,1.0,time shifting
+960.0,male,married,none,none,29.0,52.0,New Jersey,single,retail,14.0,18.0,20.0,early,1.0,time shifting
+961.0,male,single,professional,none,27.0,20.0,Delaware,single,retail,34.0,145.0,37.0,early,4.0,programming/interactive features
+962.0,male,married,professional,none,24.0,22.0,Delaware,family,retail,17.0,69.0,8.0,early,0.0,time shifting
+963.0,male,married,professional,BA,54.0,42.0,Illinois,family,specialty stores,60.0,95.0,10.0,early,1.0,cool gadget
+964.0,male,married,professional,BA,54.0,42.0,New Jersey,family,specialty stores,36.0,114.0,10.0,early,2.0,time shifting
+965.0,male,single,professional,none,30.0,43.0,Nevada,family,discount,14.0,34.0,7.0,early,1.0,schedule control
+966.0,female,married,professional,none,32.0,73.0,Arizona,single,discount,13.0,43.0,35.0,early,1.0,schedule control
+967.0,female,married,professional,BA,30.0,19.0,Kansas,single,discount,44.0,117.0,39.0,early,3.0,programming/interactive features
+968.0,female,married,none,PhD,48.0,34.0,California,family,mass-consumer electronics,35.0,96.0,29.0,late,5.0,saving favorite shows to watch as a family
+969.0,female,single,professional,MA,28.0,25.0,Idaho,single,discount,32.0,58.0,20.0,early,3.0,programming/interactive features
+970.0,male,married,none,none,27.0,60.0,Rhode Island,family,retail,16.0,34.0,39.0,early,0.0,schedule control
+971.0,female,married,none,MA,53.0,49.0,New Jersey,family,mass-consumer electronics,38.0,45.0,43.0,late,5.0,saving favorite shows to watch as a family
+972.0,male,married,professional,PhD,53.0,37.0,Delaware,family,specialty stores,52.0,245.0,8.0,early,2.0,cool gadget
+973.0,male,married,none,BA,29.0,63.0,Vermont,family,discount,15.0,55.0,12.0,early,1.0,cool gadget
+974.0,male,married,none,none,30.0,61.0,Colorado,single,discount,12.0,57.0,26.0,early,0.0,cool gadget
+975.0,female,married,none,none,27.0,26.0,Nevada,single,discount,15.0,27.0,35.0,early,1.0,time shifting
+976.0,female,married,none,MA,46.0,60.0,Maryland,family,mass-consumer electronics,50.0,235.0,24.0,late,10.0,saving favorite shows to watch as a family
+977.0,female,married,none,PhD,47.0,32.0,Arizona,family,mass-consumer electronics,42.0,177.0,30.0,late,8.0,saving favorite shows to watch as a family
+978.0,male,married,professional,none,32.0,26.0,Colorado,single,discount,13.0,44.0,4.0,early,2.0,schedule control
+979.0,female,single,professional,MA,32.0,24.0,South Carolina,single,web (ebay),36.0,102.0,48.0,early,5.0,programming/interactive features
+980.0,male,single,none,none,31.0,45.0,Arkansas,single,discount,18.0,38.0,15.0,early,1.0,schedule control
+981.0,female,married,none,BA,30.0,74.0,Maryland,family,retail,13.0,53.0,4.0,early,2.0,schedule control
+982.0,female,married,professional,none,29.0,56.0,Vermont,family,retail,12.0,24.0,43.0,early,2.0,schedule control
+983.0,female,married,professional,none,31.0,23.0,Arizona,single,retail,20.0,28.0,47.0,early,0.0,time shifting
+984.0,male,married,none,none,25.0,44.0,New York,single,discount,12.0,50.0,27.0,early,0.0,time shifting
+985.0,male,married,none,none,26.0,33.0,Pennsylvania,family,discount,12.0,45.0,38.0,early,1.0,time shifting
+986.0,female,single,professional,none,31.0,49.0,Delaware,family,discount,15.0,59.0,24.0,early,1.0,schedule control
+987.0,male,married,none,BA,51.0,79.0,Florida,family,mass-consumer electronics,37.0,134.0,44.0,late,4.0,saving favorite shows to watch as a family
+988.0,male,single,professional,MA,25.0,22.0,Washington,single,discount,28.0,77.0,3.0,early,4.0,programming/interactive features
+989.0,male,married,none,MA,44.0,54.0,Vermont,family,mass-consumer electronics,43.0,113.0,25.0,late,14.0,saving favorite shows to watch as a family
+990.0,male,single,professional,none,26.0,32.0,New Hampshire,family,discount,16.0,69.0,3.0,early,2.0,cool gadget
+991.0,male,married,professional,none,34.0,42.0,Hawaii,family,retail,20.0,47.0,26.0,early,2.0,schedule control
+992.0,female,married,none,BA,29.0,50.0,Nevada,family,discount,19.0,82.0,20.0,early,2.0,schedule control
+993.0,female,single,professional,none,30.0,20.0,Florida,single,discount,36.0,151.0,47.0,early,2.0,programming/interactive features
+994.0,male,married,professional,none,31.0,79.0,New Hampshire,single,discount,12.0,54.0,38.0,early,1.0,time shifting
+995.0,male,married,professional,BA,53.0,38.0,Maryland,family,specialty stores,40.0,123.0,11.0,early,1.0,cool gadget
+996.0,female,single,professional,none,29.0,51.0,Florida,family,retail,15.0,54.0,21.0,early,2.0,schedule control
+997.0,male,married,professional,MA,32.0,73.0,Maine,single,retail,15.0,73.0,21.0,early,0.0,schedule control
+998.0,male,married,professional,none,28.0,65.0,Georgia,single,discount,10.0,29.0,11.0,early,1.0,schedule control
+999.0,male,married,none,BA,49.0,67.0,Maine,family,mass-consumer electronics,41.0,55.0,23.0,late,10.0,saving favorite shows to watch as a family
+1000.0,female,married,professional,none,33.0,58.0,Tennessee,single,retail,23.0,104.0,1.0,early,1.0,cool gadget
