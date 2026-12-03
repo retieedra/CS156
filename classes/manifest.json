@@ -8,7 +8,40 @@
       2
     ],
     "omitted_cells": [],
-    "source": "submitted Forum workbook attachment"
+    "source": "submitted Forum workbook attachment",
+    "in_class_workbooks": [
+      {
+        "activity": "01-import-data",
+        "stem": "01-import-data",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104614/review?tab=workbooks",
+        "group": null,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/01-introduction-and-overview/in-class-workbooks/01-import-data/01-import-data.ipynb",
+        "cell_directory": "classes/01-introduction-and-overview/in-class-workbooks/01-import-data/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "ML MindMaps",
+        "stem": "ml-mindmaps",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104614/review?tab=workbooks",
+        "group": 1,
+        "status": "Forum explicitly displayed no workbooks for this group",
+        "links": [],
+        "included_cells": [],
+        "omitted_cells": [],
+        "notebook": null,
+        "cell_directory": null,
+        "syntax_notes": []
+      }
+    ]
   },
   {
     "session": 2,
@@ -23,7 +56,43 @@
       4,
       5
     ],
-    "source": "submitted Forum workbook code cells"
+    "source": "submitted Forum workbook code cells",
+    "in_class_workbooks": [
+      {
+        "activity": "02-debugging-breakout",
+        "stem": "02-debugging-breakout",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104618/review?tab=workbooks",
+        "group": null,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/02-linear-algebra-1-tensors-classification-and-regression/in-class-workbooks/02-debugging-breakout/02-debugging-breakout.ipynb",
+        "cell_directory": "classes/02-linear-algebra-1-tensors-classification-and-regression/in-class-workbooks/02-debugging-breakout/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "02-deepdive-prep",
+        "stem": "02-deepdive-prep",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104618/review?tab=workbooks",
+        "group": null,
+        "links": [],
+        "included_cells": [
+          1
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/02-linear-algebra-1-tensors-classification-and-regression/in-class-workbooks/02-deepdive-prep/02-deepdive-prep.ipynb",
+        "cell_directory": "classes/02-linear-algebra-1-tensors-classification-and-regression/in-class-workbooks/02-deepdive-prep/cells",
+        "syntax_notes": []
+      }
+    ]
   },
   {
     "session": 3,
@@ -36,7 +105,56 @@
     "omitted_cells": [
       3
     ],
-    "source": "submitted Forum workbook code cells"
+    "source": "submitted Forum workbook code cells",
+    "in_class_workbooks": [
+      {
+        "activity": "03-debugging-breakout",
+        "stem": "03-debugging-breakout",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104721/review?tab=workbooks",
+        "group": null,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/03-linear-algebra-2-collinearity/in-class-workbooks/03-debugging-breakout/03-debugging-breakout.ipynb",
+        "cell_directory": "classes/03-linear-algebra-2-collinearity/in-class-workbooks/03-debugging-breakout/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "03-deepdive-prep",
+        "stem": "03-deepdive-prep",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104721/review?tab=workbooks",
+        "group": null,
+        "links": [],
+        "included_cells": [
+          1
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/03-linear-algebra-2-collinearity/in-class-workbooks/03-deepdive-prep/03-deepdive-prep.ipynb",
+        "cell_directory": "classes/03-linear-algebra-2-collinearity/in-class-workbooks/03-deepdive-prep/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "03-pca-prep",
+        "stem": "03-pca-prep",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104721/review?tab=workbooks",
+        "group": null,
+        "links": [],
+        "included_cells": [
+          1
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/03-linear-algebra-2-collinearity/in-class-workbooks/03-pca-prep/03-pca-prep.ipynb",
+        "cell_directory": "classes/03-linear-algebra-2-collinearity/in-class-workbooks/03-pca-prep/cells",
+        "syntax_notes": []
+      }
+    ]
   },
   {
     "session": 4,
@@ -48,7 +166,45 @@
       3
     ],
     "omitted_cells": [],
-    "source": "submitted Forum workbook code cells"
+    "source": "submitted Forum workbook code cells",
+    "in_class_workbooks": [
+      {
+        "activity": "04-debugging-breakout",
+        "stem": "04-debugging-breakout",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104723/review?tab=workbooks",
+        "group": null,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/04-trees-1-classification-by-partition/in-class-workbooks/04-debugging-breakout/04-debugging-breakout.ipynb",
+        "cell_directory": "classes/04-trees-1-classification-by-partition/in-class-workbooks/04-debugging-breakout/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "04-deepdive-prep",
+        "stem": "04-deepdive-prep",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104723/review?tab=workbooks",
+        "group": null,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/04-trees-1-classification-by-partition/in-class-workbooks/04-deepdive-prep/04-deepdive-prep.ipynb",
+        "cell_directory": "classes/04-trees-1-classification-by-partition/in-class-workbooks/04-deepdive-prep/cells",
+        "syntax_notes": []
+      }
+    ]
   },
   {
     "session": 5,
@@ -62,7 +218,57 @@
     "omitted_cells": [
       4
     ],
-    "source": "submitted Forum workbook code cells"
+    "source": "submitted Forum workbook code cells",
+    "in_class_workbooks": [
+      {
+        "activity": "05-notation-breakout",
+        "stem": "05-notation-breakout",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104725/review?tab=workbooks",
+        "group": null,
+        "links": [],
+        "included_cells": [
+          1
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/05-max-likelihood-1-naive-bayes/in-class-workbooks/05-notation-breakout/05-notation-breakout.ipynb",
+        "cell_directory": "classes/05-max-likelihood-1-naive-bayes/in-class-workbooks/05-notation-breakout/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "Deep dive breakout",
+        "stem": "05-deepdive-prep",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104725/review?tab=workbooks",
+        "group": 6,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/05-max-likelihood-1-naive-bayes/in-class-workbooks/05-deepdive-prep/05-deepdive-prep.ipynb",
+        "cell_directory": "classes/05-max-likelihood-1-naive-bayes/in-class-workbooks/05-deepdive-prep/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "Drawing Breakout",
+        "stem": "drawing-breakout",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104725/review?tab=workbooks",
+        "group": 7,
+        "status": "Forum explicitly displayed no workbooks for this group",
+        "links": [],
+        "included_cells": [],
+        "omitted_cells": [],
+        "notebook": null,
+        "cell_directory": null,
+        "syntax_notes": []
+      }
+    ]
   },
   {
     "session": 6,
@@ -75,7 +281,64 @@
       4
     ],
     "omitted_cells": [],
-    "source": "submitted Forum workbook code cells"
+    "source": "submitted Forum workbook code cells",
+    "in_class_workbooks": [
+      {
+        "activity": "Debugging Breakout",
+        "stem": "06-debugging-breakout",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104896/review?tab=workbooks",
+        "group": 2,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/06-max-likelihood-2-parameter-estimation/in-class-workbooks/06-debugging-breakout/06-debugging-breakout.ipynb",
+        "cell_directory": "classes/06-max-likelihood-2-parameter-estimation/in-class-workbooks/06-debugging-breakout/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "DeepDive Prep Breakout",
+        "stem": "06-deepdive-prep",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104896/review?tab=workbooks",
+        "group": 9,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/06-max-likelihood-2-parameter-estimation/in-class-workbooks/06-deepdive-prep/06-deepdive-prep.ipynb",
+        "cell_directory": "classes/06-max-likelihood-2-parameter-estimation/in-class-workbooks/06-deepdive-prep/cells",
+        "syntax_notes": [
+          {
+            "cell": 1,
+            "note": "invalid syntax, line 1; original preserved"
+          }
+        ]
+      },
+      {
+        "activity": "derivation",
+        "stem": "06-derivation",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104896/review?tab=workbooks",
+        "group": 7,
+        "links": [],
+        "included_cells": [
+          1
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/06-max-likelihood-2-parameter-estimation/in-class-workbooks/06-derivation/06-derivation.ipynb",
+        "cell_directory": "classes/06-max-likelihood-2-parameter-estimation/in-class-workbooks/06-derivation/cells",
+        "syntax_notes": []
+      }
+    ]
   },
   {
     "session": 7,
@@ -86,7 +349,40 @@
       2
     ],
     "omitted_cells": [],
-    "source": "submitted Forum workbook code cells"
+    "source": "submitted Forum workbook code cells",
+    "in_class_workbooks": [
+      {
+        "activity": "Debugging Breakout",
+        "stem": "07-debugging-breakout",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104898/review?tab=workbooks",
+        "group": 4,
+        "links": [],
+        "included_cells": [
+          1,
+          2
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/07-networks-1-feed-forward-neural-networks/in-class-workbooks/07-debugging-breakout/07-debugging-breakout.ipynb",
+        "cell_directory": "classes/07-networks-1-feed-forward-neural-networks/in-class-workbooks/07-debugging-breakout/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "DeepDive Prep Breakout",
+        "stem": "07-deepdive-prep",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/104898/review?tab=workbooks",
+        "group": 3,
+        "links": [],
+        "included_cells": [
+          1
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/07-networks-1-feed-forward-neural-networks/in-class-workbooks/07-deepdive-prep/07-deepdive-prep.ipynb",
+        "cell_directory": "classes/07-networks-1-feed-forward-neural-networks/in-class-workbooks/07-deepdive-prep/cells",
+        "syntax_notes": []
+      }
+    ]
   },
   {
     "session": 8,
@@ -103,7 +399,52 @@
     "omitted_cells": [
       7
     ],
-    "source": "submitted Forum workbook code cells"
+    "source": "submitted Forum workbook code cells",
+    "in_class_workbooks": [
+      {
+        "activity": "Backprop Breakout",
+        "stem": "08-backprop-breakout",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105071/review?tab=workbooks",
+        "group": 1,
+        "links": [],
+        "included_cells": [
+          1
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/08-gradients-multivariate-derivatives/in-class-workbooks/08-backprop-breakout/08-backprop-breakout.ipynb",
+        "cell_directory": "classes/08-gradients-multivariate-derivatives/in-class-workbooks/08-backprop-breakout/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "DeepDive Prep Breakout",
+        "stem": "08-deepdive-prep",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105071/review?tab=workbooks",
+        "group": 5,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/08-gradients-multivariate-derivatives/in-class-workbooks/08-deepdive-prep/08-deepdive-prep.ipynb",
+        "cell_directory": "classes/08-gradients-multivariate-derivatives/in-class-workbooks/08-deepdive-prep/cells",
+        "syntax_notes": [
+          {
+            "cell": 1,
+            "note": "invalid syntax, line 1; original preserved"
+          }
+        ]
+      }
+    ]
   },
   {
     "session": 9,
@@ -120,6 +461,1319 @@
     "omitted_cells": [
       7
     ],
-    "source": "submitted Forum workbook code cells"
+    "source": "submitted Forum workbook code cells",
+    "in_class_workbooks": [
+      {
+        "activity": "Deepdive",
+        "stem": "09-deepdive",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105073/review?tab=workbooks",
+        "group": 4,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/09-metrics-and-cross-validation/in-class-workbooks/09-deepdive/09-deepdive.ipynb",
+        "cell_directory": "classes/09-metrics-and-cross-validation/in-class-workbooks/09-deepdive/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "metrics",
+        "stem": "09-metrics",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105073/review?tab=workbooks",
+        "group": 2,
+        "links": [],
+        "included_cells": [
+          1,
+          2
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/09-metrics-and-cross-validation/in-class-workbooks/09-metrics/09-metrics.ipynb",
+        "cell_directory": "classes/09-metrics-and-cross-validation/in-class-workbooks/09-metrics/cells",
+        "syntax_notes": []
+      }
+    ]
+  },
+  {
+    "session": 10,
+    "class": "10-review-1-unit-1-synthesis-and-assignment-1-prep",
+    "forum_class_id": 105075,
+    "source": "submitted Forum workbook code cells",
+    "submitted_code_cells": [],
+    "omitted_cells": [],
+    "captured": "2026-12-03",
+    "submitted_notebook": null,
+    "syntax_notes": [],
+    "attachments": [
+      {
+        "original_filename": "CS156_1st_Pipeline_Draft_for_PCW_10th_Class (1).ipynb",
+        "source": "submitted Forum workbook attachment",
+        "source_sha256": "695111e9558dce25beb98ce91f5e1a8447a51b33dc302cb109baf0e2c428c48e",
+        "included_cells": [
+          1,
+          2
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/10-review-1-unit-1-synthesis-and-assignment-1-prep/notebooks/session-10-cs156-1st-pipeline-draft-for-pcw-10th-class-1-submitted-code.ipynb",
+        "cell_directory": "classes/10-review-1-unit-1-synthesis-and-assignment-1-prep/submitted-cells/cs156-1st-pipeline-draft-for-pcw-10th-class-1",
+        "syntax_notes": []
+      }
+    ],
+    "in_class_workbooks": [
+      {
+        "activity": "Breakout 2",
+        "stem": "10-breakout-2",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105075/review?tab=workbooks",
+        "group": 1,
+        "links": [],
+        "included_cells": [],
+        "omitted_cells": [],
+        "notebook": null,
+        "cell_directory": null,
+        "syntax_notes": []
+      },
+      {
+        "activity": "Telephone 1",
+        "stem": "10-telephone-1",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105075/review?tab=workbooks",
+        "group": 5,
+        "links": [],
+        "included_cells": [],
+        "omitted_cells": [],
+        "notebook": null,
+        "cell_directory": null,
+        "syntax_notes": []
+      },
+      {
+        "activity": "Telephone 2",
+        "stem": "10-telephone-2",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105075/review?tab=workbooks",
+        "group": 4,
+        "links": [],
+        "included_cells": [],
+        "omitted_cells": [],
+        "notebook": null,
+        "cell_directory": null,
+        "syntax_notes": []
+      }
+    ]
+  },
+  {
+    "session": 11,
+    "class": "11-data-ethics-and-the-bias-variance-tradeoff",
+    "forum_class_id": 105077,
+    "source": "submitted Forum workbook code cells",
+    "submitted_code_cells": [
+      1,
+      2
+    ],
+    "omitted_cells": [
+      3
+    ],
+    "captured": "2026-12-03",
+    "submitted_notebook": "classes/11-data-ethics-and-the-bias-variance-tradeoff/notebooks/session-11-submitted-code.ipynb",
+    "syntax_notes": [],
+    "attachments": [],
+    "in_class_workbooks": [
+      {
+        "activity": "Debugging Breakout",
+        "stem": "11-debugging-breakout",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105077/review?tab=workbooks",
+        "group": 8,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/11-data-ethics-and-the-bias-variance-tradeoff/in-class-workbooks/11-debugging-breakout/11-debugging-breakout.ipynb",
+        "cell_directory": "classes/11-data-ethics-and-the-bias-variance-tradeoff/in-class-workbooks/11-debugging-breakout/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "DeepDive Prep Breakout",
+        "stem": "11-deepdive-prep",
+        "captured": "2026-10-17",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105077/review?tab=workbooks",
+        "group": 8,
+        "links": [],
+        "included_cells": [],
+        "omitted_cells": [],
+        "notebook": null,
+        "cell_directory": null,
+        "syntax_notes": []
+      }
+    ]
+  },
+  {
+    "session": 12,
+    "class": "12-basis-functions-1-functions-as-parameters",
+    "forum_class_id": 105079,
+    "source": "submitted Forum workbook code cells",
+    "submitted_code_cells": [
+      1,
+      2,
+      3
+    ],
+    "omitted_cells": [
+      4
+    ],
+    "captured": "2026-12-03",
+    "submitted_notebook": "classes/12-basis-functions-1-functions-as-parameters/notebooks/session-12-submitted-code.ipynb",
+    "syntax_notes": [],
+    "attachments": [],
+    "in_class_workbooks": [
+      {
+        "activity": "Debugging Breakout",
+        "stem": "12-debugging-breakout",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105079/review?tab=workbooks",
+        "status": null,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/12-basis-functions-1-functions-as-parameters/in-class-workbooks/12-debugging-breakout/12-debugging-breakout.ipynb",
+        "cell_directory": "classes/12-basis-functions-1-functions-as-parameters/in-class-workbooks/12-debugging-breakout/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "DeepDive Prep Breakout",
+        "stem": "12-deepdive-prep-breakout",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105079/review?tab=workbooks",
+        "status": null,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/12-basis-functions-1-functions-as-parameters/in-class-workbooks/12-deepdive-prep-breakout/12-deepdive-prep-breakout.ipynb",
+        "cell_directory": "classes/12-basis-functions-1-functions-as-parameters/in-class-workbooks/12-deepdive-prep-breakout/cells",
+        "syntax_notes": []
+      }
+    ]
+  },
+  {
+    "session": 13,
+    "class": "13-projections-1-support-vector-machines-and-kernels",
+    "forum_class_id": 105081,
+    "source": "submitted Forum workbook code cells",
+    "submitted_code_cells": [
+      1,
+      2
+    ],
+    "omitted_cells": [
+      3
+    ],
+    "captured": "2026-12-03",
+    "submitted_notebook": "classes/13-projections-1-support-vector-machines-and-kernels/notebooks/session-13-submitted-code.ipynb",
+    "syntax_notes": [],
+    "attachments": [],
+    "in_class_workbooks": [
+      {
+        "activity": "Bo planning",
+        "stem": "13-bo-planning",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105081/review?tab=workbooks",
+        "status": null,
+        "links": [],
+        "included_cells": [],
+        "omitted_cells": [],
+        "notebook": null,
+        "cell_directory": null,
+        "syntax_notes": []
+      },
+      {
+        "activity": "Common Confusions",
+        "stem": "13-common-confusions",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105081/review?tab=workbooks",
+        "status": "No workbooks exist for this group",
+        "links": [],
+        "included_cells": [],
+        "omitted_cells": [],
+        "notebook": null,
+        "cell_directory": null,
+        "syntax_notes": []
+      },
+      {
+        "activity": "Decision functions",
+        "stem": "13-decision-functions",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105081/review?tab=workbooks",
+        "status": null,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/13-projections-1-support-vector-machines-and-kernels/in-class-workbooks/13-decision-functions/13-decision-functions.ipynb",
+        "cell_directory": "classes/13-projections-1-support-vector-machines-and-kernels/in-class-workbooks/13-decision-functions/cells",
+        "syntax_notes": [
+          {
+            "cell": 2,
+            "note": "invalid syntax, line 8; original preserved"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "session": 14,
+    "class": "14-trees-2-xgboost",
+    "forum_class_id": 105083,
+    "source": "submitted Forum workbook code cells",
+    "submitted_code_cells": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "omitted_cells": [],
+    "captured": "2026-12-03",
+    "submitted_notebook": "classes/14-trees-2-xgboost/notebooks/session-14-submitted-code.ipynb",
+    "syntax_notes": [],
+    "attachments": [],
+    "in_class_workbooks": [
+      {
+        "activity": "DeepDive Breakout",
+        "stem": "14-deepdive-breakout",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105083/review?tab=workbooks",
+        "status": null,
+        "links": [
+          {
+            "title": "collab",
+            "url": "https://colab.research.google.com/"
+          }
+        ],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/14-trees-2-xgboost/in-class-workbooks/14-deepdive-breakout/14-deepdive-breakout.ipynb",
+        "cell_directory": "classes/14-trees-2-xgboost/in-class-workbooks/14-deepdive-breakout/cells",
+        "syntax_notes": [
+          {
+            "cell": 1,
+            "note": "invalid syntax, line 1; original preserved"
+          }
+        ]
+      },
+      {
+        "activity": "pseudo algo",
+        "stem": "14-pseudo-algo",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105083/review?tab=workbooks",
+        "status": null,
+        "links": [],
+        "included_cells": [
+          1
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/14-trees-2-xgboost/in-class-workbooks/14-pseudo-algo/14-pseudo-algo.ipynb",
+        "cell_directory": "classes/14-trees-2-xgboost/in-class-workbooks/14-pseudo-algo/cells",
+        "syntax_notes": []
+      }
+    ]
+  },
+  {
+    "session": 15,
+    "class": "15-basis-functions-2-ridge-and-lasso",
+    "forum_class_id": 105085,
+    "source": "submitted Forum workbook code cells",
+    "submitted_code_cells": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "omitted_cells": [
+      7
+    ],
+    "captured": "2026-12-03",
+    "submitted_notebook": "classes/15-basis-functions-2-ridge-and-lasso/notebooks/session-15-submitted-code.ipynb",
+    "syntax_notes": [
+      {
+        "cell": 1,
+        "note": "invalid syntax, line 2; original preserved"
+      }
+    ],
+    "attachments": [
+      {
+        "original_filename": "CS156_Class_15.ipynb",
+        "source": "submitted Forum workbook attachment",
+        "source_sha256": "8c4d2735ac9bf58ccd61fc399dc228878a8e8ed7884656d216e05f33ba2eb8e1",
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "omitted_cells": [
+          7
+        ],
+        "notebook": "classes/15-basis-functions-2-ridge-and-lasso/notebooks/session-15-cs156-class-15-submitted-code.ipynb",
+        "cell_directory": "classes/15-basis-functions-2-ridge-and-lasso/submitted-cells/cs156-class-15",
+        "syntax_notes": [
+          {
+            "cell": 1,
+            "note": "invalid syntax, line 2; original preserved"
+          }
+        ]
+      }
+    ],
+    "in_class_workbooks": [
+      {
+        "activity": "Breakout dungeon1",
+        "stem": "15-breakout-dungeon1",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105085/review?tab=workbooks",
+        "status": null,
+        "links": [
+          {
+            "title": "this",
+            "url": "https://colab.research.google.com/drive/1cr_CBhjey0wsF2mudEiIC8H9KeIKDqWj?usp=sharing"
+          },
+          {
+            "title": "here",
+            "url": "https://gist.github.com/Prof-Watson/39f9ba7a309499a4155763a66a346847"
+          }
+        ],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/15-basis-functions-2-ridge-and-lasso/in-class-workbooks/15-breakout-dungeon1/15-breakout-dungeon1.ipynb",
+        "cell_directory": "classes/15-basis-functions-2-ridge-and-lasso/in-class-workbooks/15-breakout-dungeon1/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "Breakout dungeon2",
+        "stem": "15-breakout-dungeon2",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105085/review?tab=workbooks",
+        "status": null,
+        "links": [
+          {
+            "title": "this",
+            "url": "https://colab.research.google.com/drive/1cr_CBhjey0wsF2mudEiIC8H9KeIKDqWj?usp=sharing"
+          },
+          {
+            "title": "here",
+            "url": "https://gist.github.com/Prof-Watson/39f9ba7a309499a4155763a66a346847"
+          }
+        ],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/15-basis-functions-2-ridge-and-lasso/in-class-workbooks/15-breakout-dungeon2/15-breakout-dungeon2.ipynb",
+        "cell_directory": "classes/15-basis-functions-2-ridge-and-lasso/in-class-workbooks/15-breakout-dungeon2/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "PCW breakout",
+        "stem": "15-pcw-breakout",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105085/review?tab=workbooks",
+        "status": null,
+        "links": [
+          {
+            "title": "ill-posed problem",
+            "url": "https://en.wikipedia.org/wiki/Regularization_(mathematics))"
+          },
+          {
+            "title": "5 Whys",
+            "url": "https://en.wikipedia.org/wiki/Five_whys"
+          }
+        ],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/15-basis-functions-2-ridge-and-lasso/in-class-workbooks/15-pcw-breakout/15-pcw-breakout.ipynb",
+        "cell_directory": "classes/15-basis-functions-2-ridge-and-lasso/in-class-workbooks/15-pcw-breakout/cells",
+        "syntax_notes": []
+      }
+    ]
+  },
+  {
+    "session": 16,
+    "class": "16-dimensionality-reduction-1-pca",
+    "forum_class_id": 105087,
+    "source": "submitted Forum workbook code cells",
+    "submitted_code_cells": [
+      1,
+      2,
+      4
+    ],
+    "omitted_cells": [
+      3
+    ],
+    "captured": "2026-12-03",
+    "submitted_notebook": "classes/16-dimensionality-reduction-1-pca/notebooks/session-16-submitted-code.ipynb",
+    "syntax_notes": [],
+    "attachments": [],
+    "in_class_workbooks": [
+      {
+        "activity": "Debugging Breakout",
+        "stem": "16-debugging-breakout",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105087/review?tab=workbooks",
+        "status": null,
+        "links": [
+          {
+            "title": "repo",
+            "url": "https://github.com/minerva-university/cs156/tree/master/session07"
+          },
+          {
+            "title": "here",
+            "url": "https://towardsdatascience.com/the-mathematics-behind-principal-component-analysis-fff2d7f4b643"
+          },
+          {
+            "title": "here",
+            "url": "https://medium.com/hackerati/eigenstyle-8c52cc979029"
+          },
+          {
+            "title": "here",
+            "url": "http://joelgrus.com/2013/06/24/t-shirts-feminism-parenting-and-data-science-part-2-eigenshirts/"
+          },
+          {
+            "title": "Image Net",
+            "url": "http://www.image-net.org/%20%22Image%20net%22"
+          },
+          {
+            "title": "following",
+            "url": "https://scikit-learn.org/stable/auto_examples/decomposition/plot_pca_iris.html"
+          },
+          {
+            "title": "tutorials",
+            "url": "http://scikit-learn.org/stable/auto_examples/decomposition/plot_faces_decomposition.html"
+          },
+          {
+            "title": "Jerseys",
+            "url": "https://course-resources.minerva.kgi.edu/uploaded_files/mke/YpANOV/jerseys.zip"
+          },
+          {
+            "title": "Shirts",
+            "url": "https://course-resources.minerva.kgi.edu/uploaded_files/mke/rQb8dn/shirts.zip"
+          },
+          {
+            "title": "Male Clothing",
+            "url": "https://course-resources.minerva.kgi.edu/uploaded_files/mke/nA93zn/male-clothing.zip"
+          },
+          {
+            "title": "Female Clothing",
+            "url": "https://course-resources.minerva.kgi.edu/uploaded_files/mke/VL14ar/female-clothing.zip"
+          },
+          {
+            "title": "glob",
+            "url": "https://pynative.com/python-glob/"
+          }
+        ],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/16-dimensionality-reduction-1-pca/in-class-workbooks/16-debugging-breakout/16-debugging-breakout.ipynb",
+        "cell_directory": "classes/16-dimensionality-reduction-1-pca/in-class-workbooks/16-debugging-breakout/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "DeepDive Prep Breakout",
+        "stem": "16-deepdive-prep-breakout",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105087/review?tab=workbooks",
+        "status": null,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/16-dimensionality-reduction-1-pca/in-class-workbooks/16-deepdive-prep-breakout/16-deepdive-prep-breakout.ipynb",
+        "cell_directory": "classes/16-dimensionality-reduction-1-pca/in-class-workbooks/16-deepdive-prep-breakout/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "Future Prep Breakout",
+        "stem": "16-future-prep-breakout",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105087/review?tab=workbooks",
+        "status": null,
+        "links": [
+          {
+            "title": "this",
+            "url": "https://www.kaggle.com/datasets/vishalsubbiah/pokemon-images-and-types?select=images"
+          },
+          {
+            "title": "one-hot vectors",
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.OneHotEncoder.html"
+          },
+          {
+            "title": "Split",
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.train_test_split.html"
+          },
+          {
+            "title": "confusion matrix",
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.confusion_matrix.html"
+          },
+          {
+            "title": "classification report",
+            "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.classification_report.html"
+          },
+          {
+            "title": "Jerseys",
+            "url": "https://course-resources.minerva.kgi.edu/uploaded_files/mke/YpANOV/jerseys.zip"
+          },
+          {
+            "title": "Shirts",
+            "url": "https://course-resources.minerva.kgi.edu/uploaded_files/mke/rQb8dn/shirts.zip"
+          },
+          {
+            "title": "Male Clothing",
+            "url": "https://course-resources.minerva.kgi.edu/uploaded_files/mke/nA93zn/male-clothing.zip"
+          },
+          {
+            "title": "Female Clothing",
+            "url": "https://course-resources.minerva.kgi.edu/uploaded_files/mke/VL14ar/female-clothing.zip"
+          },
+          {
+            "title": "Image Net",
+            "url": "http://www.image-net.org/%20%22Image%20net%22"
+          },
+          {
+            "title": "following",
+            "url": "https://scikit-learn.org/stable/auto_examples/decomposition/plot_pca_iris.html"
+          },
+          {
+            "title": "tutorials",
+            "url": "http://scikit-learn.org/stable/auto_examples/decomposition/plot_faces_decomposition.html"
+          }
+        ],
+        "included_cells": [
+          1,
+          2,
+          3
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/16-dimensionality-reduction-1-pca/in-class-workbooks/16-future-prep-breakout/16-future-prep-breakout.ipynb",
+        "cell_directory": "classes/16-dimensionality-reduction-1-pca/in-class-workbooks/16-future-prep-breakout/cells",
+        "syntax_notes": [
+          {
+            "cell": 1,
+            "note": "invalid syntax, line 1; original preserved"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "session": 17,
+    "class": "17-projections-2-filters-convolutions-and-transforms",
+    "forum_class_id": 105089,
+    "source": "submitted Forum workbook code cells",
+    "submitted_code_cells": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "omitted_cells": [],
+    "captured": "2026-12-03",
+    "submitted_notebook": "classes/17-projections-2-filters-convolutions-and-transforms/notebooks/session-17-submitted-code.ipynb",
+    "syntax_notes": [],
+    "attachments": [],
+    "in_class_workbooks": [
+      {
+        "activity": "Convolutional Calculations",
+        "stem": "17-convolutional-calculations",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105089/review?tab=workbooks",
+        "status": "No workbooks exist for this group",
+        "links": [],
+        "included_cells": [],
+        "omitted_cells": [],
+        "notebook": null,
+        "cell_directory": null,
+        "syntax_notes": []
+      },
+      {
+        "activity": "Deep Dive",
+        "stem": "17-deep-dive",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105089/review?tab=workbooks",
+        "status": null,
+        "links": [
+          {
+            "title": "here",
+            "url": "https://colab.research.google.com/drive/1R5uvCFdrO0bPOGvbOrAeNBPxawqtt1e0?usp=sharing"
+          }
+        ],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/17-projections-2-filters-convolutions-and-transforms/in-class-workbooks/17-deep-dive/17-deep-dive.ipynb",
+        "cell_directory": "classes/17-projections-2-filters-convolutions-and-transforms/in-class-workbooks/17-deep-dive/cells",
+        "syntax_notes": [
+          {
+            "cell": 1,
+            "note": "invalid syntax, line 1; original preserved"
+          }
+        ]
+      },
+      {
+        "activity": "PCW Breakout",
+        "stem": "17-pcw-breakout",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105089/review?tab=workbooks",
+        "status": null,
+        "links": [
+          {
+            "title": "here",
+            "url": "https://colab.research.google.com/drive/137WRMn6Ydfe_9VeA9tg213GD13fUTfyn#scrollTo=WIgZNSoLXzn9"
+          },
+          {
+            "title": "wiki page",
+            "url": "https://en.wikipedia.org/wiki/Sobel_operator"
+          }
+        ],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/17-projections-2-filters-convolutions-and-transforms/in-class-workbooks/17-pcw-breakout/17-pcw-breakout.ipynb",
+        "cell_directory": "classes/17-projections-2-filters-convolutions-and-transforms/in-class-workbooks/17-pcw-breakout/cells",
+        "syntax_notes": []
+      }
+    ]
+  },
+  {
+    "session": 18,
+    "class": "18-dimensionality-reduction-2-autoencoders",
+    "forum_class_id": 105091,
+    "source": "submitted Forum workbook code cells",
+    "submitted_code_cells": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "omitted_cells": [
+      11,
+      12,
+      13
+    ],
+    "captured": "2026-12-03",
+    "submitted_notebook": "classes/18-dimensionality-reduction-2-autoencoders/notebooks/session-18-submitted-code.ipynb",
+    "syntax_notes": [
+      {
+        "cell": 1,
+        "note": "invalid syntax, line 1; original preserved"
+      }
+    ],
+    "attachments": [],
+    "in_class_workbooks": [
+      {
+        "activity": "Debugging Breakout",
+        "stem": "18-debugging-breakout",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105091/review?tab=workbooks",
+        "status": null,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/18-dimensionality-reduction-2-autoencoders/in-class-workbooks/18-debugging-breakout/18-debugging-breakout.ipynb",
+        "cell_directory": "classes/18-dimensionality-reduction-2-autoencoders/in-class-workbooks/18-debugging-breakout/cells",
+        "syntax_notes": [
+          {
+            "cell": 1,
+            "note": "invalid syntax, line 1; original preserved"
+          }
+        ]
+      },
+      {
+        "activity": "DeepDive Prep Breakout",
+        "stem": "18-deepdive-prep-breakout",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105091/review?tab=workbooks",
+        "status": null,
+        "links": [
+          {
+            "title": "here",
+            "url": "https://colab.research.google.com/drive/1YbkVri54YQUh_FqD7pQQ7Yyxe0NHZ756#scrollTo=Csj58Ou1DGgy"
+          }
+        ],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/18-dimensionality-reduction-2-autoencoders/in-class-workbooks/18-deepdive-prep-breakout/18-deepdive-prep-breakout.ipynb",
+        "cell_directory": "classes/18-dimensionality-reduction-2-autoencoders/in-class-workbooks/18-deepdive-prep-breakout/cells",
+        "syntax_notes": [
+          {
+            "cell": 1,
+            "note": "invalid syntax, line 1; original preserved"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "session": 19,
+    "class": "19-time-series-2-recurrent-neural-networks",
+    "forum_class_id": 105093,
+    "source": "submitted Forum workbook code cells",
+    "submitted_code_cells": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "omitted_cells": [],
+    "captured": "2026-12-03",
+    "submitted_notebook": "classes/19-time-series-2-recurrent-neural-networks/notebooks/session-19-submitted-code.ipynb",
+    "syntax_notes": [],
+    "attachments": [],
+    "in_class_workbooks": [
+      {
+        "activity": "alice",
+        "stem": "19-alice",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105093/review?tab=workbooks",
+        "status": null,
+        "links": [
+          {
+            "title": "https://colab.research.google.com/drive/1Mlaf2QEEPaGcriyC2fFncomA5poPMra0#scrollTo=y8ZpqU4snaZ_",
+            "url": "https://colab.research.google.com/drive/1Mlaf2QEEPaGcriyC2fFncomA5poPMra0#scrollTo=y8ZpqU4snaZ_"
+          }
+        ],
+        "included_cells": [],
+        "omitted_cells": [],
+        "notebook": null,
+        "cell_directory": null,
+        "syntax_notes": []
+      },
+      {
+        "activity": "Common Confusions",
+        "stem": "19-common-confusions",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105093/review?tab=workbooks",
+        "status": null,
+        "links": [
+          {
+            "title": "here",
+            "url": "https://www.tensorflow.org/text/tutorials/text_generation"
+          }
+        ],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/19-time-series-2-recurrent-neural-networks/in-class-workbooks/19-common-confusions/19-common-confusions.ipynb",
+        "cell_directory": "classes/19-time-series-2-recurrent-neural-networks/in-class-workbooks/19-common-confusions/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "Text generation with RNNs",
+        "stem": "19-text-generation-with-rnns",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105093/review?tab=workbooks",
+        "status": null,
+        "links": [
+          {
+            "title": "notebook",
+            "url": "https://colab.research.google.com/github/google/flax/blob/main/examples/seq2seq/seq2seq.ipynb"
+          }
+        ],
+        "included_cells": [],
+        "omitted_cells": [],
+        "notebook": null,
+        "cell_directory": null,
+        "syntax_notes": []
+      }
+    ]
+  },
+  {
+    "session": 20,
+    "class": "20-networks-2-transfer-learning",
+    "forum_class_id": 105095,
+    "source": "submitted Forum workbook code cells",
+    "submitted_code_cells": [],
+    "omitted_cells": [],
+    "captured": "2026-12-03",
+    "submitted_notebook": null,
+    "syntax_notes": [],
+    "attachments": [
+      {
+        "original_filename": "transfer_learning.ipynb.zip",
+        "source": "submitted Forum workbook attachment",
+        "source_sha256": "5fe5029a9ca6d8e96e980a99820519e33e6e79450e287d798325f75f26923bed",
+        "included_cells": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38
+        ],
+        "omitted_cells": [
+          1,
+          2
+        ],
+        "notebook": "classes/20-networks-2-transfer-learning/notebooks/session-20-transfer-learning-submitted-code.ipynb",
+        "cell_directory": "classes/20-networks-2-transfer-learning/submitted-cells/transfer-learning",
+        "syntax_notes": []
+      }
+    ],
+    "in_class_workbooks": [
+      {
+        "activity": "Breakout 1",
+        "stem": "20-breakout-1",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105095/review?tab=workbooks",
+        "status": null,
+        "links": [
+          {
+            "title": "activation atlas",
+            "url": "https://distill.pub/2019/activation-atlas/"
+          },
+          {
+            "title": "here",
+            "url": "https://www.researchgate.net/figure/t-SNE-visualization-for-the-last-layer-features-of-the-pre-trained-ImageNet-classifier-1_fig4_349025949"
+          }
+        ],
+        "included_cells": [],
+        "omitted_cells": [],
+        "notebook": null,
+        "cell_directory": null,
+        "syntax_notes": []
+      },
+      {
+        "activity": "Breakout 2",
+        "stem": "20-breakout-2",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105095/review?tab=workbooks",
+        "status": null,
+        "links": [
+          {
+            "title": "activation-atlas",
+            "url": "https://distill.pub/2019/activation-atlas/"
+          }
+        ],
+        "included_cells": [
+          1,
+          2,
+          3
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/20-networks-2-transfer-learning/in-class-workbooks/20-breakout-2/20-breakout-2.ipynb",
+        "cell_directory": "classes/20-networks-2-transfer-learning/in-class-workbooks/20-breakout-2/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "PCW Breakout",
+        "stem": "20-pcw-breakout",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105095/review?tab=workbooks",
+        "status": null,
+        "links": [
+          {
+            "title": "here",
+            "url": "https://www.tensorflow.org/tutorials/images/transfer_learning"
+          }
+        ],
+        "included_cells": [],
+        "omitted_cells": [],
+        "notebook": null,
+        "cell_directory": null,
+        "syntax_notes": []
+      }
+    ]
+  },
+  {
+    "session": 21,
+    "class": "21-review-2-unit-2-synthesis-and-assignment-2-prep",
+    "forum_class_id": 105146,
+    "source": "submitted Forum workbook code cells",
+    "submitted_code_cells": [],
+    "omitted_cells": [
+      1
+    ],
+    "captured": "2026-12-03",
+    "submitted_notebook": null,
+    "syntax_notes": [],
+    "attachments": [
+      {
+        "original_filename": "Copy_of_CS156_First_Pipeline_for_PCW_Session_22.ipynb",
+        "source": "submitted Forum workbook attachment",
+        "source_sha256": "5cc207426eab048f9f421f924787dfad4af87c598d19a1cfeca76caf7fbca89c",
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/21-review-2-unit-2-synthesis-and-assignment-2-prep/notebooks/session-21-copy-of-cs156-first-pipeline-for-pcw-session-22-submitted-code.ipynb",
+        "cell_directory": "classes/21-review-2-unit-2-synthesis-and-assignment-2-prep/submitted-cells/copy-of-cs156-first-pipeline-for-pcw-session-22",
+        "syntax_notes": [
+          {
+            "cell": 1,
+            "note": "invalid syntax, line 8; original preserved"
+          }
+        ]
+      }
+    ],
+    "in_class_workbooks": [
+      {
+        "activity": "DeepDive Prep Breakout",
+        "stem": "21-deepdive-prep-breakout",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105146/review?tab=workbooks",
+        "status": null,
+        "links": [],
+        "included_cells": [
+          1
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/21-review-2-unit-2-synthesis-and-assignment-2-prep/in-class-workbooks/21-deepdive-prep-breakout/21-deepdive-prep-breakout.ipynb",
+        "cell_directory": "classes/21-review-2-unit-2-synthesis-and-assignment-2-prep/in-class-workbooks/21-deepdive-prep-breakout/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "DeepDive Prep",
+        "stem": "21-deepdive-prep",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105146/review?tab=workbooks",
+        "status": null,
+        "links": [],
+        "included_cells": [
+          1
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/21-review-2-unit-2-synthesis-and-assignment-2-prep/in-class-workbooks/21-deepdive-prep/21-deepdive-prep.ipynb",
+        "cell_directory": "classes/21-review-2-unit-2-synthesis-and-assignment-2-prep/in-class-workbooks/21-deepdive-prep/cells",
+        "syntax_notes": []
+      }
+    ]
+  },
+  {
+    "session": 22,
+    "class": "22-time-series-1-hidden-markov-models",
+    "forum_class_id": 105144,
+    "source": "submitted Forum workbook code cells",
+    "submitted_code_cells": [],
+    "omitted_cells": [],
+    "captured": "2026-12-03",
+    "submitted_notebook": null,
+    "syntax_notes": [],
+    "attachments": [
+      {
+        "original_filename": "hmm_casino.ipynb",
+        "source": "submitted Forum workbook attachment",
+        "source_sha256": "34a3680fffb56b0d16170bf0b696c618160772e12efec7050c3bee4f0cfe17f2",
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/22-time-series-1-hidden-markov-models/notebooks/session-22-hmm-casino-submitted-code.ipynb",
+        "cell_directory": "classes/22-time-series-1-hidden-markov-models/submitted-cells/hmm-casino",
+        "syntax_notes": [
+          {
+            "cell": 1,
+            "note": "invalid syntax, line 1; original preserved"
+          }
+        ]
+      },
+      {
+        "original_filename": "casino_demo.ipynb",
+        "source": "submitted Forum workbook attachment",
+        "source_sha256": "58adc08e3130a0aaa9d8da7bea23efee339926ef695978aff58c6a68a2f8403c",
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/22-time-series-1-hidden-markov-models/notebooks/session-22-casino-demo-submitted-code.ipynb",
+        "cell_directory": "classes/22-time-series-1-hidden-markov-models/submitted-cells/casino-demo",
+        "syntax_notes": [
+          {
+            "cell": 1,
+            "note": "invalid syntax, line 1; original preserved"
+          }
+        ]
+      }
+    ],
+    "in_class_workbooks": [
+      {
+        "activity": "EM Algorithm",
+        "stem": "22-em-algorithm",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105144/review?tab=workbooks",
+        "status": null,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/22-time-series-1-hidden-markov-models/in-class-workbooks/22-em-algorithm/22-em-algorithm.ipynb",
+        "cell_directory": "classes/22-time-series-1-hidden-markov-models/in-class-workbooks/22-em-algorithm/cells",
+        "syntax_notes": []
+      },
+      {
+        "activity": "PreClassWork",
+        "stem": "22-preclasswork",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105144/review?tab=workbooks",
+        "status": null,
+        "links": [
+          {
+            "title": "symbol dataset",
+            "url": "https://github.com/minerva-university/cs156/blob/master/session23/symbol.zip"
+          }
+        ],
+        "included_cells": [
+          1
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/22-time-series-1-hidden-markov-models/in-class-workbooks/22-preclasswork/22-preclasswork.ipynb",
+        "cell_directory": "classes/22-time-series-1-hidden-markov-models/in-class-workbooks/22-preclasswork/cells",
+        "syntax_notes": [
+          {
+            "cell": 1,
+            "note": "invalid syntax, line 11; original preserved"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "session": 23,
+    "class": "23-attention",
+    "forum_class_id": 105148,
+    "source": "submitted Forum workbook code cells",
+    "submitted_code_cells": [
+      1,
+      3
+    ],
+    "omitted_cells": [
+      2
+    ],
+    "captured": "2026-12-03",
+    "submitted_notebook": "classes/23-attention/notebooks/session-23-submitted-code.ipynb",
+    "syntax_notes": [],
+    "attachments": [],
+    "in_class_workbooks": [
+      {
+        "activity": "Transformer from scratch",
+        "stem": "23-transformer-from-scratch",
+        "captured": "2026-12-03",
+        "source": "https://forum.minerva.edu/app/courses/4077/sections/13535/classes/105148/review?tab=workbooks",
+        "status": null,
+        "links": [],
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/23-attention/in-class-workbooks/23-transformer-from-scratch/23-transformer-from-scratch.ipynb",
+        "cell_directory": "classes/23-attention/in-class-workbooks/23-transformer-from-scratch/cells",
+        "syntax_notes": [
+          {
+            "cell": 5,
+            "note": "invalid syntax, line 2; original preserved"
+          }
+        ]
+      }
+    ]
   }
 ]

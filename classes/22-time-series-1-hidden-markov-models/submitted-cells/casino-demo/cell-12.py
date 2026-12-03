@@ -1,0 +1,8 @@
+print("True Parameters:")
+print_params(params)
+print("")
+print("EM Estimated Parameters:")
+print_params(em_params)
+print("")
+print("Adam (lr=0.1) Estimated Parameters:")
+print_params(adam_results[0.1][0])
