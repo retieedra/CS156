@@ -1,6 +1,6 @@
 # CS156 class and workbook code
 
-Code from sessions **1–23** of CS156: Finding Patterns in Data with Machine Learning, through December 3, 2026.
+Code from sessions **1–24** of CS156: Finding Patterns in Data with Machine Learning, through December 8, 2026.
 
 The existing class-by-class structure is preserved: `submitted-cells/` contains numbered submitted code and `notebooks/` contains matching code-only notebooks. Uploaded notebook submissions have their own named cell folders. `in-class-workbooks/` contains breakout and deep-dive code, organized by activity.
 
@@ -31,8 +31,9 @@ Original source order and historical errors are preserved. Class notebook output
 | 21 | [Review 2: Unit 2 Synthesis and Assignment 2 Prep](classes/21-review-2-unit-2-synthesis-and-assignment-2-prep/) | 13 | 2 |
 | 22 | [Time Series 1: Hidden Markov models](classes/22-time-series-1-hidden-markov-models/) | 30 | 2 |
 | 23 | [Attention](classes/23-attention/) | 2 | 1 |
+| 24 | [Transformer-Based Large Language Models](classes/24-transformer-based-large-language-models/) | 47 | Not checked |
 
-The [manifest](classes/manifest.json) records source provenance, cell numbers, omissions, and syntax notes. Submitted sessions 1–9 and breakout captures 1–11 reuse the existing verified archives; later submissions and group workbooks were read from Forum on December 3. Activities without inline code or with no workbook are recorded in their class README. Linked external teaching notebooks are listed as references.
+The [manifest](classes/manifest.json) records source provenance, cell numbers, omissions, and syntax notes. Submitted sessions 1–9 and breakout captures 1–11 reuse the existing verified archives; sessions 10–23 submissions and group workbooks were read from Forum on December 3. Session 24 submitted PCW was read on December 8; its 47-cell notebook attachment is archived, while its in-class activities were outside this PCW-only update. Session 25 is upcoming on December 10 and is not included. Activities without inline code or with no workbook are recorded in their class README. Linked external teaching notebooks are listed as references.
 
 ## Assignments
 

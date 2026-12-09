@@ -1,0 +1,15 @@
+sns.set_theme()
+fig, ax = plt.subplots(2, 2, figsize=(12,4))
+ax = [a for a_list in ax for a in a_list]
+for i in range(len(ax)):
+    ax[i].plot(np.arange(1,17), pe[i,:16], color=f'C{i}', marker="o", markersize=6, markeredgecolor="black")
+    ax[i].set_title(f"Encoding in hidden dimension {i+1}")
+    ax[i].set_xlabel("Position in sequence", fontsize=10)
+    ax[i].set_ylabel("Positional encoding", fontsize=10)
+    ax[i].set_xticks(np.arange(1,17))
+    ax[i].tick_params(axis='both', which='major', labelsize=10)
+    ax[i].tick_params(axis='both', which='minor', labelsize=8)
+    ax[i].set_ylim(-1.2, 1.2)
+fig.subplots_adjust(hspace=0.8)
+sns.reset_orig()
+plt.show()

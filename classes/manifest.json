@@ -1775,5 +1775,87 @@
         ]
       }
     ]
+  },
+  {
+    "session": 24,
+    "class": "24-transformer-based-large-language-models",
+    "forum_class_id": 105150,
+    "source": "submitted Forum workbook attachment",
+    "submitted_code_cells": [],
+    "omitted_cells": [],
+    "captured": "2026-12-08",
+    "submitted_notebook": null,
+    "syntax_notes": [],
+    "attachments": [
+      {
+        "original_filename": "Transformers_and_MHAttention.ipynb",
+        "source": "submitted Forum workbook attachment",
+        "source_sha256": "37db7e8ed4683c6e25b230c06c6d5e42a9bbdcaac9d14c19dc2b46ac6816a846",
+        "included_cells": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47
+        ],
+        "omitted_cells": [],
+        "notebook": "classes/24-transformer-based-large-language-models/notebooks/session-24-transformers-and-mhattention-submitted-code.ipynb",
+        "cell_directory": "classes/24-transformer-based-large-language-models/submitted-cells/transformers-and-mhattention",
+        "syntax_notes": [
+          {
+            "cell": 1,
+            "note": "IPython %matplotlib magic; valid notebook syntax, not plain Python; original preserved"
+          },
+          {
+            "cell": 32,
+            "note": "IPython !pip shell command; valid notebook syntax, not plain Python; original preserved"
+          }
+        ]
+      }
+    ],
+    "in_class_workbooks": [],
+    "in_class_workbooks_status": "Not collected in this PCW-only update"
   }
 ]
