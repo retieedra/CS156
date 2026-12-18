@@ -37,4 +37,6 @@ The [manifest](classes/manifest.json) records source provenance, cell numbers, o
 
 ## Assignments
 
-Existing [assignment files](assignments/) are preserved, including the [First Pipeline](assignments/01-first-pipeline/) and [Second Pipeline](assignments/02-second-pipeline/).
+- [First Pipeline](assignments/01-first-pipeline/)
+- [Second Pipeline](assignments/02-second-pipeline/)
+- [Final Pipeline](assignments/03-final-pipeline/) · [Analysis notebook](assignments/03-final-pipeline/CS156_Final_Pipeline.ipynb) · [790 examples from 33 parishes](assignments/03-final-pipeline/data/examples.csv)
